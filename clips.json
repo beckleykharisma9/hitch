@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:19:15Z",
-  "count": 177,
+  "generatedAt": "2026-12-21T18:21:32Z",
+  "count": 178,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3286,6 +3286,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x24 - Madame Mystery.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x24%20-%20Madame%20Mystery.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x25 - The Little Man Who Was There.EN",
+      "folder": "Alfred Hitchcock Presents - 05x25 - The Little Man Who Was There.EN",
+      "title": "Alfred Hitchcock Presents - 05x25 - The Little Man Who Was There.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x25 - The Little Man Who Was There.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x25%20-%20The%20Little%20Man%20Who%20Was%20There.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x25 - The Little Man Who Was There.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x25%20-%20The%20Little%20Man%20Who%20Was%20There.EN/thumb.jpg",
+      "duration": 1504.3,
+      "durationLabel": "25:04",
+      "segments": 151,
+      "fileCount": 155,
+      "sizeMB": 328.3,
+      "createdAt": "2026-12-21T18:20:04Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x25 - The Little Man Who Was There.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x25%20-%20The%20Little%20Man%20Who%20Was%20There.EN/subs/default.vtt",
           "default": true
         }
       ]
