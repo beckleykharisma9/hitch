@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:57:29Z",
-  "count": 194,
+  "generatedAt": "2026-12-21T19:00:46Z",
+  "count": 195,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3779,6 +3779,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S06E04.The.Contest.for.Arron.Gold.DVDRip.x264-HANDJOB/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E04.The.Contest.for.Arron.Gold.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S06E05.The.Five.Forty.Eight.DVDRip.x264-HANDJOB",
+      "folder": "Alfred.Hitchcock.Presents.S06E05.The.Five.Forty.Eight.DVDRip.x264-HANDJOB",
+      "title": "Alfred.Hitchcock.Presents.S06E05.The.Five.Forty.Eight.DVDRip.x264-HANDJOB",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-7",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S06E05.The.Five.Forty.Eight.DVDRip.x264-HANDJOB/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E05.The.Five.Forty.Eight.DVDRip.x264-HANDJOB/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S06E05.The.Five.Forty.Eight.DVDRip.x264-HANDJOB/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E05.The.Five.Forty.Eight.DVDRip.x264-HANDJOB/thumb.jpg",
+      "duration": 1467.84,
+      "durationLabel": "24:28",
+      "segments": 161,
+      "fileCount": 165,
+      "sizeMB": 487.88,
+      "createdAt": "2026-12-21T18:58:46Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S06E05.The.Five.Forty.Eight.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E05.The.Five.Forty.Eight.DVDRip.x264-HANDJOB/subs/default.vtt",
           "default": true
         }
       ]
