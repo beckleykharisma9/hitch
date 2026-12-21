@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T12:02:18Z",
-  "count": 15,
+  "generatedAt": "2026-12-21T12:04:48Z",
+  "count": 16,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -441,6 +441,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E15_The_big_switch/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E15_The_big_switch/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E16_You_got_to_have_luck",
+      "folder": "AH_Presents_S1E16_You_got_to_have_luck",
+      "title": "AH_Presents_S1E16_You_got_to_have_luck",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E16_You_got_to_have_luck/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E16_You_got_to_have_luck/index.m3u8",
+      "thumbnail": "AH_Presents_S1E16_You_got_to_have_luck/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E16_You_got_to_have_luck/thumb.jpg",
+      "duration": 1544.51,
+      "durationLabel": "25:45",
+      "segments": 155,
+      "fileCount": 159,
+      "sizeMB": 141.48,
+      "createdAt": "2026-12-21T12:04:04Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E16_You_got_to_have_luck/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E16_You_got_to_have_luck/subs/default.vtt",
           "default": true
         }
       ]
