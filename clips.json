@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T12:43:14Z",
-  "count": 28,
+  "generatedAt": "2026-12-21T12:45:35Z",
+  "count": 29,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -818,6 +818,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E28_Portrait_of_Jocelyn/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E28_Portrait_of_Jocelyn/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby",
+      "folder": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby",
+      "title": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby/index.m3u8",
+      "thumbnail": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby/thumb.jpg",
+      "duration": 1563.6,
+      "durationLabel": "26:04",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 129.77,
+      "createdAt": "2026-12-21T12:44:49Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby/subs/default.vtt",
           "default": true
         }
       ]
