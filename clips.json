@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T16:00:17Z",
-  "count": 117,
+  "generatedAt": "2026-12-21T16:02:49Z",
+  "count": 118,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -2622,6 +2622,35 @@
       "fileCount": 158,
       "sizeMB": 100.55,
       "createdAt": "2026-12-21T14:34:32Z"
+    },
+    {
+      "id": "S04E01 Poison",
+      "folder": "S04E01 Poison",
+      "title": "S04E01 Poison",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "S04E01 Poison/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E01%20Poison/index.m3u8",
+      "thumbnail": "S04E01 Poison/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E01%20Poison/thumb.jpg",
+      "duration": 1565.15,
+      "durationLabel": "26:05",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 149.98,
+      "createdAt": "2026-12-21T16:01:55Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "S04E01 Poison/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E01%20Poison/subs/default.vtt",
+          "default": true
+        }
+      ]
     }
   ],
   "sortOrder": "asc"
