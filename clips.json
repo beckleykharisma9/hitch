@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:35:48Z",
-  "count": 106,
+  "generatedAt": "2026-12-21T15:37:58Z",
+  "count": 107,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -541,6 +541,25 @@
       "fileCount": 161,
       "sizeMB": 105.72,
       "createdAt": "2026-12-21T15:35:01Z"
+    },
+    {
+      "id": "03 x 29 Alfred Hitchcock Presents - Fatal figures",
+      "folder": "03 x 29 Alfred Hitchcock Presents - Fatal figures",
+      "title": "03 x 29 Alfred Hitchcock Presents - Fatal figures",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 29 Alfred Hitchcock Presents - Fatal figures/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2029%20Alfred%20Hitchcock%20Presents%20-%20Fatal%20figures/index.m3u8",
+      "thumbnail": "03 x 29 Alfred Hitchcock Presents - Fatal figures/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2029%20Alfred%20Hitchcock%20Presents%20-%20Fatal%20figures/thumb.jpg",
+      "duration": 1563.31,
+      "durationLabel": "26:03",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 115.14,
+      "createdAt": "2026-12-21T15:37:09Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
