@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T19:28:39Z",
-  "count": 204,
+  "generatedAt": "2026-12-21T19:31:56Z",
+  "count": 205,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -4069,6 +4069,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S06E14.The.Changing.Heart.DVDRip.x264-HANDJOB/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E14.The.Changing.Heart.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S06E15.Summer.Shade.DVDRip.x264-HANDJOB",
+      "folder": "Alfred.Hitchcock.Presents.S06E15.Summer.Shade.DVDRip.x264-HANDJOB",
+      "title": "Alfred.Hitchcock.Presents.S06E15.Summer.Shade.DVDRip.x264-HANDJOB",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-7",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S06E15.Summer.Shade.DVDRip.x264-HANDJOB/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E15.Summer.Shade.DVDRip.x264-HANDJOB/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S06E15.Summer.Shade.DVDRip.x264-HANDJOB/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E15.Summer.Shade.DVDRip.x264-HANDJOB/thumb.jpg",
+      "duration": 1452.99,
+      "durationLabel": "24:13",
+      "segments": 146,
+      "fileCount": 150,
+      "sizeMB": 397.21,
+      "createdAt": "2026-12-21T19:29:56Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S06E15.Summer.Shade.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E15.Summer.Shade.DVDRip.x264-HANDJOB/subs/default.vtt",
           "default": true
         }
       ]
