@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T13:17:44Z",
-  "count": 42,
+  "generatedAt": "2026-12-21T13:19:51Z",
+  "count": 43,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1197,6 +1197,25 @@
       "fileCount": 156,
       "sizeMB": 127.23,
       "createdAt": "2026-12-21T13:16:57Z"
+    },
+    {
+      "id": "AH_Presents_S2E04_Kill with kindness",
+      "folder": "AH_Presents_S2E04_Kill with kindness",
+      "title": "AH_Presents_S2E04_Kill with kindness",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S2E04_Kill with kindness/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E04_Kill%20with%20kindness/index.m3u8",
+      "thumbnail": "AH_Presents_S2E04_Kill with kindness/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E04_Kill%20with%20kindness/thumb.jpg",
+      "duration": 1534.07,
+      "durationLabel": "25:34",
+      "segments": 154,
+      "fileCount": 157,
+      "sizeMB": 127.58,
+      "createdAt": "2026-12-21T13:19:01Z"
     }
   ],
   "sortOrder": "asc"
