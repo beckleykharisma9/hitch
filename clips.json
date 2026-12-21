@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T13:00:46Z",
-  "count": 35,
+  "generatedAt": "2026-12-21T13:03:17Z",
+  "count": 36,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1021,6 +1021,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E35_The_legacy/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E35_The_legacy/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E36_Mink",
+      "folder": "AH_Presents_S1E36_Mink",
+      "title": "AH_Presents_S1E36_Mink",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S1E36_Mink/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E36_Mink/index.m3u8",
+      "thumbnail": "AH_Presents_S1E36_Mink/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E36_Mink/thumb.jpg",
+      "duration": 1555.99,
+      "durationLabel": "25:56",
+      "segments": 156,
+      "fileCount": 160,
+      "sizeMB": 118.07,
+      "createdAt": "2026-12-21T13:02:33Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E36_Mink/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E36_Mink/subs/default.vtt",
           "default": true
         }
       ]
