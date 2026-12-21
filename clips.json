@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:07:12Z",
-  "count": 171,
+  "generatedAt": "2026-12-21T18:09:04Z",
+  "count": 172,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3112,6 +3112,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x17 - The Cure.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x17%20-%20The%20Cure.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x18 - Backward, Turn Backward.EN",
+      "folder": "Alfred Hitchcock Presents - 05x18 - Backward, Turn Backward.EN",
+      "title": "Alfred Hitchcock Presents - 05x18 - Backward, Turn Backward.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x18 - Backward, Turn Backward.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x18%20-%20Backward%2C%20Turn%20Backward.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x18 - Backward, Turn Backward.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x18%20-%20Backward%2C%20Turn%20Backward.EN/thumb.jpg",
+      "duration": 1519.1,
+      "durationLabel": "25:19",
+      "segments": 152,
+      "fileCount": 156,
+      "sizeMB": 328.37,
+      "createdAt": "2026-12-21T18:07:45Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x18 - Backward, Turn Backward.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x18%20-%20Backward%2C%20Turn%20Backward.EN/subs/default.vtt",
           "default": true
         }
       ]
