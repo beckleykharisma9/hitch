@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:40:36Z",
-  "count": 108,
+  "generatedAt": "2026-12-21T15:42:46Z",
+  "count": 109,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -579,6 +579,25 @@
       "fileCount": 160,
       "sizeMB": 174.94,
       "createdAt": "2026-12-21T15:39:38Z"
+    },
+    {
+      "id": "03 x 31 Alfred Hitchcock Presents - The festive season",
+      "folder": "03 x 31 Alfred Hitchcock Presents - The festive season",
+      "title": "03 x 31 Alfred Hitchcock Presents - The festive season",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 31 Alfred Hitchcock Presents - The festive season/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2031%20Alfred%20Hitchcock%20Presents%20-%20The%20festive%20season/index.m3u8",
+      "thumbnail": "03 x 31 Alfred Hitchcock Presents - The festive season/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2031%20Alfred%20Hitchcock%20Presents%20-%20The%20festive%20season/thumb.jpg",
+      "duration": 1569.82,
+      "durationLabel": "26:10",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 82.34,
+      "createdAt": "2026-12-21T15:41:59Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
