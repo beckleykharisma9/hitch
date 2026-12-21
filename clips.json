@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T16:53:46Z",
-  "count": 138,
+  "generatedAt": "2026-12-21T16:56:11Z",
+  "count": 139,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3228,6 +3228,35 @@
           "label": "Default",
           "src": "S04E21 Relative Value/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E21%20Relative%20Value/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "S04E22 The Right Price",
+      "folder": "S04E22 The Right Price",
+      "title": "S04E22 The Right Price",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-5",
+      "branch": "main",
+      "src": "S04E22 The Right Price/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E22%20The%20Right%20Price/index.m3u8",
+      "thumbnail": "S04E22 The Right Price/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E22%20The%20Right%20Price/thumb.jpg",
+      "duration": 1547.76,
+      "durationLabel": "25:48",
+      "segments": 155,
+      "fileCount": 159,
+      "sizeMB": 133.26,
+      "createdAt": "2026-12-21T16:55:22Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "S04E22 The Right Price/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E22%20The%20Right%20Price/subs/default.vtt",
           "default": true
         }
       ]
