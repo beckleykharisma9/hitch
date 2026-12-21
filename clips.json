@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:47:19Z",
-  "count": 111,
+  "generatedAt": "2026-12-21T15:49:26Z",
+  "count": 112,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -636,6 +636,25 @@
       "fileCount": 160,
       "sizeMB": 135.74,
       "createdAt": "2026-12-21T15:46:31Z"
+    },
+    {
+      "id": "03 x 34 Alfred Hitchcock Presents - The crocodile case",
+      "folder": "03 x 34 Alfred Hitchcock Presents - The crocodile case",
+      "title": "03 x 34 Alfred Hitchcock Presents - The crocodile case",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 34 Alfred Hitchcock Presents - The crocodile case/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2034%20Alfred%20Hitchcock%20Presents%20-%20The%20crocodile%20case/index.m3u8",
+      "thumbnail": "03 x 34 Alfred Hitchcock Presents - The crocodile case/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2034%20Alfred%20Hitchcock%20Presents%20-%20The%20crocodile%20case/thumb.jpg",
+      "duration": 1567.82,
+      "durationLabel": "26:08",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 129.16,
+      "createdAt": "2026-12-21T15:48:38Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
