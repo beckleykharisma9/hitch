@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:56:05Z",
-  "count": 115,
+  "generatedAt": "2026-12-21T15:58:11Z",
+  "count": 116,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -712,6 +712,25 @@
       "fileCount": 160,
       "sizeMB": 131.02,
       "createdAt": "2026-12-21T15:55:12Z"
+    },
+    {
+      "id": "03 x 38 Alfred Hitchcock Presents - The impromptu murder",
+      "folder": "03 x 38 Alfred Hitchcock Presents - The impromptu murder",
+      "title": "03 x 38 Alfred Hitchcock Presents - The impromptu murder",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 38 Alfred Hitchcock Presents - The impromptu murder/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2038%20Alfred%20Hitchcock%20Presents%20-%20The%20impromptu%20murder/index.m3u8",
+      "thumbnail": "03 x 38 Alfred Hitchcock Presents - The impromptu murder/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2038%20Alfred%20Hitchcock%20Presents%20-%20The%20impromptu%20murder/thumb.jpg",
+      "duration": 1554.3,
+      "durationLabel": "25:54",
+      "segments": 156,
+      "fileCount": 159,
+      "sizeMB": 103.43,
+      "createdAt": "2026-12-21T15:57:24Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
