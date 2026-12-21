@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T19:42:03Z",
-  "count": 208,
+  "generatedAt": "2026-12-21T19:45:02Z",
+  "count": 209,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -4185,6 +4185,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S06E19.The.Landlady.DVDRip.x264-HANDJOB",
+      "folder": "Alfred.Hitchcock.Presents.S06E19.The.Landlady.DVDRip.x264-HANDJOB",
+      "title": "Alfred.Hitchcock.Presents.S06E19.The.Landlady.DVDRip.x264-HANDJOB",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-8",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S06E19.The.Landlady.DVDRip.x264-HANDJOB/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E19.The.Landlady.DVDRip.x264-HANDJOB/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S06E19.The.Landlady.DVDRip.x264-HANDJOB/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E19.The.Landlady.DVDRip.x264-HANDJOB/thumb.jpg",
+      "duration": 1470.93,
+      "durationLabel": "24:31",
+      "segments": 147,
+      "fileCount": 151,
+      "sizeMB": 372.75,
+      "createdAt": "2026-12-21T19:43:15Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S06E19.The.Landlady.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E19.The.Landlady.DVDRip.x264-HANDJOB/subs/default.vtt",
           "default": true
         }
       ]
