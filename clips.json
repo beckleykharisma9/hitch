@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:23:35Z",
-  "count": 179,
+  "generatedAt": "2026-12-21T18:25:36Z",
+  "count": 180,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3344,6 +3344,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x26 - Mother, May I Go Out to Swim.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x26%20-%20Mother%2C%20May%20I%20Go%20Out%20to%20Swim.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x27 - The Cuckoo Clock.EN",
+      "folder": "Alfred Hitchcock Presents - 05x27 - The Cuckoo Clock.EN",
+      "title": "Alfred Hitchcock Presents - 05x27 - The Cuckoo Clock.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x27 - The Cuckoo Clock.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x27%20-%20The%20Cuckoo%20Clock.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x27 - The Cuckoo Clock.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x27%20-%20The%20Cuckoo%20Clock.EN/thumb.jpg",
+      "duration": 1548.76,
+      "durationLabel": "25:49",
+      "segments": 154,
+      "fileCount": 158,
+      "sizeMB": 328.45,
+      "createdAt": "2026-12-21T18:24:11Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x27 - The Cuckoo Clock.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x27%20-%20The%20Cuckoo%20Clock.EN/subs/default.vtt",
           "default": true
         }
       ]
