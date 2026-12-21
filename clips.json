@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T11:45:55Z",
-  "count": 8,
+  "generatedAt": "2026-12-21T11:48:17Z",
+  "count": 9,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -238,6 +238,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E08_Our_cook_s_a_treasure/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E08_Our_cook_s_a_treasure/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E09_The_long_shot",
+      "folder": "AH_Presents_S1E09_The_long_shot",
+      "title": "AH_Presents_S1E09_The_long_shot",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E09_The_long_shot/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E09_The_long_shot/index.m3u8",
+      "thumbnail": "AH_Presents_S1E09_The_long_shot/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E09_The_long_shot/thumb.jpg",
+      "duration": 1560.99,
+      "durationLabel": "26:01",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 132.99,
+      "createdAt": "2026-12-21T11:47:32Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E09_The_long_shot/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E09_The_long_shot/subs/default.vtt",
           "default": true
         }
       ]
