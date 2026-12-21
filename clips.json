@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:02:44Z",
-  "count": 91,
+  "generatedAt": "2026-12-21T15:04:56Z",
+  "count": 92,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -256,6 +256,25 @@
       "fileCount": 158,
       "sizeMB": 113.13,
       "createdAt": "2026-12-21T15:01:57Z"
+    },
+    {
+      "id": "03 x 14 Alfred Hitchcock Presents - The percentage",
+      "folder": "03 x 14 Alfred Hitchcock Presents - The percentage",
+      "title": "03 x 14 Alfred Hitchcock Presents - The percentage",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "03 x 14 Alfred Hitchcock Presents - The percentage/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2014%20Alfred%20Hitchcock%20Presents%20-%20The%20percentage/index.m3u8",
+      "thumbnail": "03 x 14 Alfred Hitchcock Presents - The percentage/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2014%20Alfred%20Hitchcock%20Presents%20-%20The%20percentage/thumb.jpg",
+      "duration": 1556.97,
+      "durationLabel": "25:57",
+      "segments": 156,
+      "fileCount": 159,
+      "sizeMB": 120.83,
+      "createdAt": "2026-12-21T15:04:10Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
