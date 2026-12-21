@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T17:19:00Z",
-  "count": 148,
+  "generatedAt": "2026-12-21T17:21:36Z",
+  "count": 149,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3518,6 +3518,35 @@
           "label": "Default",
           "src": "S04E31 Your Witness/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E31%20Your%20Witness/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "S04E32 Human Interest Story",
+      "folder": "S04E32 Human Interest Story",
+      "title": "S04E32 Human Interest Story",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-5",
+      "branch": "main",
+      "src": "S04E32 Human Interest Story/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E32%20Human%20Interest%20Story/index.m3u8",
+      "thumbnail": "S04E32 Human Interest Story/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E32%20Human%20Interest%20Story/thumb.jpg",
+      "duration": 1567.52,
+      "durationLabel": "26:08",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 128.05,
+      "createdAt": "2026-12-21T17:20:45Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "S04E32 Human Interest Story/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E32%20Human%20Interest%20Story/subs/default.vtt",
           "default": true
         }
       ]
