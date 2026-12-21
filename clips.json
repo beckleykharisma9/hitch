@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T17:55:07Z",
-  "count": 165,
+  "generatedAt": "2026-12-21T17:57:18Z",
+  "count": 166,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -2938,6 +2938,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x11 - Road Hog.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x11%20-%20Road%20Hog.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x12 - Specialty of the House.EN",
+      "folder": "Alfred Hitchcock Presents - 05x12 - Specialty of the House.EN",
+      "title": "Alfred Hitchcock Presents - 05x12 - Specialty of the House.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x12 - Specialty of the House.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x12%20-%20Specialty%20of%20the%20House.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x12 - Specialty of the House.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x12%20-%20Specialty%20of%20the%20House.EN/thumb.jpg",
+      "duration": 1501.04,
+      "durationLabel": "25:01",
+      "segments": 149,
+      "fileCount": 153,
+      "sizeMB": 315.46,
+      "createdAt": "2026-12-21T17:55:58Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x12 - Specialty of the House.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x12%20-%20Specialty%20of%20the%20House.EN/subs/default.vtt",
           "default": true
         }
       ]
