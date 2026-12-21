@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T11:55:18Z",
-  "count": 12,
+  "generatedAt": "2026-12-21T11:57:45Z",
+  "count": 13,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -354,6 +354,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E13_The_Cheney_vase",
+      "folder": "AH_Presents_S1E13_The_Cheney_vase",
+      "title": "AH_Presents_S1E13_The_Cheney_vase",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E13_The_Cheney_vase/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E13_The_Cheney_vase/index.m3u8",
+      "thumbnail": "AH_Presents_S1E13_The_Cheney_vase/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E13_The_Cheney_vase/thumb.jpg",
+      "duration": 1527.13,
+      "durationLabel": "25:27",
+      "segments": 153,
+      "fileCount": 157,
+      "sizeMB": 130.77,
+      "createdAt": "2026-12-21T11:57:03Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E13_The_Cheney_vase/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E13_The_Cheney_vase/subs/default.vtt",
           "default": true
         }
       ]
