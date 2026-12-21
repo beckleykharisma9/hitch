@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:11:13Z",
-  "count": 173,
+  "generatedAt": "2026-12-21T18:13:13Z",
+  "count": 174,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3170,6 +3170,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x19 - Not the Running Type.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x19%20-%20Not%20the%20Running%20Type.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x21 - Hitch Hike.EN",
+      "folder": "Alfred Hitchcock Presents - 05x21 - Hitch Hike.EN",
+      "title": "Alfred Hitchcock Presents - 05x21 - Hitch Hike.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x21 - Hitch Hike.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x21%20-%20Hitch%20Hike.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x21 - Hitch Hike.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x21%20-%20Hitch%20Hike.EN/thumb.jpg",
+      "duration": 1522.82,
+      "durationLabel": "25:23",
+      "segments": 152,
+      "fileCount": 156,
+      "sizeMB": 328.32,
+      "createdAt": "2026-12-21T18:11:48Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x21 - Hitch Hike.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x21%20-%20Hitch%20Hike.EN/subs/default.vtt",
           "default": true
         }
       ]
