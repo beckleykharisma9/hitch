@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T17:11:43Z",
-  "count": 145,
+  "generatedAt": "2026-12-21T17:14:04Z",
+  "count": 146,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3431,6 +3431,35 @@
           "label": "Default",
           "src": "S04E28 The Impossible Dream/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E28%20The%20Impossible%20Dream/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "S04E29 Banquo's Chair",
+      "folder": "S04E29 Banquo's Chair",
+      "title": "S04E29 Banquo's Chair",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-5",
+      "branch": "main",
+      "src": "S04E29 Banquo's Chair/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E29%20Banquo%27s%20Chair/index.m3u8",
+      "thumbnail": "S04E29 Banquo's Chair/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E29%20Banquo%27s%20Chair/thumb.jpg",
+      "duration": 1495.08,
+      "durationLabel": "24:55",
+      "segments": 150,
+      "fileCount": 154,
+      "sizeMB": 122.7,
+      "createdAt": "2026-12-21T17:13:16Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "S04E29 Banquo's Chair/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E29%20Banquo%27s%20Chair/subs/default.vtt",
           "default": true
         }
       ]
