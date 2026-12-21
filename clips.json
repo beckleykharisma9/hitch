@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:42:46Z",
-  "count": 109,
+  "generatedAt": "2026-12-21T15:45:00Z",
+  "count": 110,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -598,6 +598,25 @@
       "fileCount": 160,
       "sizeMB": 82.34,
       "createdAt": "2026-12-21T15:41:59Z"
+    },
+    {
+      "id": "03 x 32 Alfred Hitchcock Presents - Listen, listen",
+      "folder": "03 x 32 Alfred Hitchcock Presents - Listen, listen",
+      "title": "03 x 32 Alfred Hitchcock Presents - Listen, listen",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 32 Alfred Hitchcock Presents - Listen, listen/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2032%20Alfred%20Hitchcock%20Presents%20-%20Listen%2C%20listen/index.m3u8",
+      "thumbnail": "03 x 32 Alfred Hitchcock Presents - Listen, listen/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2032%20Alfred%20Hitchcock%20Presents%20-%20Listen%2C%20listen/thumb.jpg",
+      "duration": 1565.15,
+      "durationLabel": "26:05",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 126.48,
+      "createdAt": "2026-12-21T15:44:10Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
