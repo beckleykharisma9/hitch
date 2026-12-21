@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T13:24:04Z",
-  "count": 45,
+  "generatedAt": "2026-12-21T13:26:10Z",
+  "count": 46,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1254,6 +1254,25 @@
       "fileCount": 158,
       "sizeMB": 105.14,
       "createdAt": "2026-12-21T13:23:19Z"
+    },
+    {
+      "id": "AH_Presents_S2E10_Jonathan",
+      "folder": "AH_Presents_S2E10_Jonathan",
+      "title": "AH_Presents_S2E10_Jonathan",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S2E10_Jonathan/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E10_Jonathan/index.m3u8",
+      "thumbnail": "AH_Presents_S2E10_Jonathan/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E10_Jonathan/thumb.jpg",
+      "duration": 1538.12,
+      "durationLabel": "25:38",
+      "segments": 154,
+      "fileCount": 157,
+      "sizeMB": 102.26,
+      "createdAt": "2026-12-21T13:25:26Z"
     }
   ],
   "sortOrder": "asc"
