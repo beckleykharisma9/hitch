@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T13:39:12Z",
-  "count": 52,
+  "generatedAt": "2026-12-21T13:41:21Z",
+  "count": 53,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1387,6 +1387,25 @@
       "fileCount": 162,
       "sizeMB": 119.08,
       "createdAt": "2026-12-21T13:38:26Z"
+    },
+    {
+      "id": "AH_Presents_S2E17_My brother, Richard",
+      "folder": "AH_Presents_S2E17_My brother, Richard",
+      "title": "AH_Presents_S2E17_My brother, Richard",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S2E17_My brother, Richard/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E17_My%20brother%2C%20Richard/index.m3u8",
+      "thumbnail": "AH_Presents_S2E17_My brother, Richard/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E17_My%20brother%2C%20Richard/thumb.jpg",
+      "duration": 1506.71,
+      "durationLabel": "25:07",
+      "segments": 151,
+      "fileCount": 154,
+      "sizeMB": 108.07,
+      "createdAt": "2026-12-21T13:40:36Z"
     }
   ],
   "sortOrder": "asc"
