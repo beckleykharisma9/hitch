@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:21:32Z",
-  "count": 178,
+  "generatedAt": "2026-12-21T18:23:35Z",
+  "count": 179,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3315,6 +3315,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x25 - The Little Man Who Was There.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x25%20-%20The%20Little%20Man%20Who%20Was%20There.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x26 - Mother, May I Go Out to Swim.EN",
+      "folder": "Alfred Hitchcock Presents - 05x26 - Mother, May I Go Out to Swim.EN",
+      "title": "Alfred Hitchcock Presents - 05x26 - Mother, May I Go Out to Swim.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x26 - Mother, May I Go Out to Swim.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x26%20-%20Mother%2C%20May%20I%20Go%20Out%20to%20Swim.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x26 - Mother, May I Go Out to Swim.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x26%20-%20Mother%2C%20May%20I%20Go%20Out%20to%20Swim.EN/thumb.jpg",
+      "duration": 1572.66,
+      "durationLabel": "26:13",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 328.36,
+      "createdAt": "2026-12-21T18:22:07Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x26 - Mother, May I Go Out to Swim.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x26%20-%20Mother%2C%20May%20I%20Go%20Out%20to%20Swim.EN/subs/default.vtt",
           "default": true
         }
       ]
