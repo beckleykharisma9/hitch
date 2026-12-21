@@ -1,0 +1,43 @@
+{
+  "repo": {
+    "owner": "beckleykharisma9",
+    "name": "hitch",
+    "branch": "main",
+    "pagesUrl": "https://beckleykharisma9.github.io/hitch/",
+    "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
+    "githubUrl": "https://github.com/beckleykharisma9/hitch"
+  },
+  "generatedAt": "2026-12-21T11:28:36Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "AH_Presents_S1E01_Revenge",
+      "folder": "AH_Presents_S1E01_Revenge",
+      "title": "AH_Presents_S1E01_Revenge",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E01_Revenge/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E01_Revenge/index.m3u8",
+      "thumbnail": "AH_Presents_S1E01_Revenge/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E01_Revenge/thumb.jpg",
+      "duration": 1576.64,
+      "durationLabel": "26:17",
+      "segments": 158,
+      "fileCount": 162,
+      "sizeMB": 138.04,
+      "createdAt": "2026-12-21T11:27:39Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E01_Revenge/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E01_Revenge/subs/default.vtt",
+          "default": true
+        }
+      ]
+    }
+  ]
+}
