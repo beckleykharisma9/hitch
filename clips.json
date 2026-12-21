@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:11:28Z",
-  "count": 95,
+  "generatedAt": "2026-12-21T15:13:56Z",
+  "count": 96,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -332,6 +332,25 @@
       "fileCount": 158,
       "sizeMB": 111.67,
       "createdAt": "2026-12-21T15:10:40Z"
+    },
+    {
+      "id": "03 x 18 Alfred Hitchcock Presents - Miss Bracegirdle does her duty",
+      "folder": "03 x 18 Alfred Hitchcock Presents - Miss Bracegirdle does her duty",
+      "title": "03 x 18 Alfred Hitchcock Presents - Miss Bracegirdle does her duty",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 18 Alfred Hitchcock Presents - Miss Bracegirdle does her duty/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2018%20Alfred%20Hitchcock%20Presents%20-%20Miss%20Bracegirdle%20does%20her%20duty/index.m3u8",
+      "thumbnail": "03 x 18 Alfred Hitchcock Presents - Miss Bracegirdle does her duty/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2018%20Alfred%20Hitchcock%20Presents%20-%20Miss%20Bracegirdle%20does%20her%20duty/thumb.jpg",
+      "duration": 1557.81,
+      "durationLabel": "25:58",
+      "segments": 156,
+      "fileCount": 159,
+      "sizeMB": 170.26,
+      "createdAt": "2026-12-21T15:13:03Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
