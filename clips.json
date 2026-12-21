@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T12:14:44Z",
-  "count": 20,
+  "generatedAt": "2026-12-21T12:17:10Z",
+  "count": 21,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -586,6 +586,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E20_And_so_died_Riabouchinska/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E20_And_so_died_Riabouchinska/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E21_Safe_conduct",
+      "folder": "AH_Presents_S1E21_Safe_conduct",
+      "title": "AH_Presents_S1E21_Safe_conduct",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E21_Safe_conduct/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E21_Safe_conduct/index.m3u8",
+      "thumbnail": "AH_Presents_S1E21_Safe_conduct/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E21_Safe_conduct/thumb.jpg",
+      "duration": 1514.28,
+      "durationLabel": "25:14",
+      "segments": 152,
+      "fileCount": 156,
+      "sizeMB": 124.06,
+      "createdAt": "2026-12-21T12:16:27Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E21_Safe_conduct/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E21_Safe_conduct/subs/default.vtt",
           "default": true
         }
       ]
