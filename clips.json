@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T20:28:30Z",
-  "count": 221,
+  "generatedAt": "2026-12-21T20:33:14Z",
+  "count": 222,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -4562,6 +4562,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S06E31.The.Gloating.Place.DVDRip.x264-HANDJOB/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E31.The.Gloating.Place.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB",
+      "folder": "Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB",
+      "title": "Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-8",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB/thumb.jpg",
+      "duration": 1472.51,
+      "durationLabel": "24:33",
+      "segments": 181,
+      "fileCount": 185,
+      "sizeMB": 522.68,
+      "createdAt": "2026-12-21T20:29:59Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB/subs/default.vtt",
           "default": true
         }
       ]
