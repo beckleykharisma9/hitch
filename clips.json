@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T21:14:48Z",
-  "count": 233,
+  "generatedAt": "2026-12-21T21:18:14Z",
+  "count": 234,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -4910,6 +4910,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S07E05.DVDRip.x264-BATEMAN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E05.DVDRip.x264-BATEMAN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S07E06.DVDRip.x264-BATEMAN",
+      "folder": "Alfred.Hitchcock.Presents.S07E06.DVDRip.x264-BATEMAN",
+      "title": "Alfred.Hitchcock.Presents.S07E06.DVDRip.x264-BATEMAN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-9",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S07E06.DVDRip.x264-BATEMAN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E06.DVDRip.x264-BATEMAN/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S07E06.DVDRip.x264-BATEMAN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E06.DVDRip.x264-BATEMAN/thumb.jpg",
+      "duration": 1462.8,
+      "durationLabel": "24:23",
+      "segments": 146,
+      "fileCount": 150,
+      "sizeMB": 373.0,
+      "createdAt": "2026-12-21T21:15:52Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S07E06.DVDRip.x264-BATEMAN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E06.DVDRip.x264-BATEMAN/subs/default.vtt",
           "default": true
         }
       ]
