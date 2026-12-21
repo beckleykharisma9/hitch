@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:07:24Z",
-  "count": 65,
+  "generatedAt": "2026-12-21T14:09:36Z",
+  "count": 66,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1634,6 +1634,25 @@
       "fileCount": 156,
       "sizeMB": 100.93,
       "createdAt": "2026-12-21T14:06:41Z"
+    },
+    {
+      "id": "AH_Presents_S2E30_The three dreams of Mr",
+      "folder": "AH_Presents_S2E30_The three dreams of Mr",
+      "title": "AH_Presents_S2E30_The three dreams of Mr",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "AH_Presents_S2E30_The three dreams of Mr/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E30_The%20three%20dreams%20of%20Mr/index.m3u8",
+      "thumbnail": "AH_Presents_S2E30_The three dreams of Mr/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E30_The%20three%20dreams%20of%20Mr/thumb.jpg",
+      "duration": 1528.74,
+      "durationLabel": "25:29",
+      "segments": 153,
+      "fileCount": 156,
+      "sizeMB": 129.16,
+      "createdAt": "2026-12-21T14:08:50Z"
     }
   ],
   "sortOrder": "asc"
