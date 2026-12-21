@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T13:52:17Z",
-  "count": 58,
+  "generatedAt": "2026-12-21T13:54:20Z",
+  "count": 59,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1501,6 +1501,25 @@
       "fileCount": 157,
       "sizeMB": 119.03,
       "createdAt": "2026-12-21T13:51:32Z"
+    },
+    {
+      "id": "AH_Presents_S2E23_One for the Road",
+      "folder": "AH_Presents_S2E23_One for the Road",
+      "title": "AH_Presents_S2E23_One for the Road",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S2E23_One for the Road/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E23_One%20for%20the%20Road/index.m3u8",
+      "thumbnail": "AH_Presents_S2E23_One for the Road/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E23_One%20for%20the%20Road/thumb.jpg",
+      "duration": 1509.88,
+      "durationLabel": "25:10",
+      "segments": 151,
+      "fileCount": 154,
+      "sizeMB": 96.82,
+      "createdAt": "2026-12-21T13:53:38Z"
     }
   ],
   "sortOrder": "asc"
