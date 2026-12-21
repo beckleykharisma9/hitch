@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T13:47:51Z",
-  "count": 56,
+  "generatedAt": "2026-12-21T13:50:02Z",
+  "count": 57,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1463,6 +1463,25 @@
       "fileCount": 155,
       "sizeMB": 95.98,
       "createdAt": "2026-12-21T13:47:07Z"
+    },
+    {
+      "id": "AH_Presents_S2E21_Number twenty-two",
+      "folder": "AH_Presents_S2E21_Number twenty-two",
+      "title": "AH_Presents_S2E21_Number twenty-two",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S2E21_Number twenty-two/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E21_Number%20twenty-two/index.m3u8",
+      "thumbnail": "AH_Presents_S2E21_Number twenty-two/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E21_Number%20twenty-two/thumb.jpg",
+      "duration": 1530.07,
+      "durationLabel": "25:30",
+      "segments": 154,
+      "fileCount": 157,
+      "sizeMB": 98.06,
+      "createdAt": "2026-12-21T13:49:19Z"
     }
   ],
   "sortOrder": "asc"
