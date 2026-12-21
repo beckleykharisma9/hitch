@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T11:52:54Z",
-  "count": 11,
+  "generatedAt": "2026-12-21T11:55:18Z",
+  "count": 12,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -325,6 +325,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E11_Guilty_witness/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E11_Guilty_witness/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid",
+      "folder": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid",
+      "title": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid/index.m3u8",
+      "thumbnail": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid/thumb.jpg",
+      "duration": 1514.25,
+      "durationLabel": "25:14",
+      "segments": 152,
+      "fileCount": 156,
+      "sizeMB": 142.01,
+      "createdAt": "2026-12-21T11:54:33Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid/subs/default.vtt",
           "default": true
         }
       ]
