@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:45:00Z",
-  "count": 110,
+  "generatedAt": "2026-12-21T15:47:19Z",
+  "count": 111,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -617,6 +617,25 @@
       "fileCount": 160,
       "sizeMB": 126.48,
       "createdAt": "2026-12-21T15:44:10Z"
+    },
+    {
+      "id": "03 x 33 Alfred Hitchcock Presents - Post mortem",
+      "folder": "03 x 33 Alfred Hitchcock Presents - Post mortem",
+      "title": "03 x 33 Alfred Hitchcock Presents - Post mortem",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 33 Alfred Hitchcock Presents - Post mortem/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2033%20Alfred%20Hitchcock%20Presents%20-%20Post%20mortem/index.m3u8",
+      "thumbnail": "03 x 33 Alfred Hitchcock Presents - Post mortem/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2033%20Alfred%20Hitchcock%20Presents%20-%20Post%20mortem/thumb.jpg",
+      "duration": 1564.82,
+      "durationLabel": "26:05",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 135.74,
+      "createdAt": "2026-12-21T15:46:31Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
