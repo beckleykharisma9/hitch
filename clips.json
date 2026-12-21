@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:13:56Z",
-  "count": 96,
+  "generatedAt": "2026-12-21T15:16:14Z",
+  "count": 97,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -351,6 +351,25 @@
       "fileCount": 159,
       "sizeMB": 170.26,
       "createdAt": "2026-12-21T15:13:03Z"
+    },
+    {
+      "id": "03 x 19 Alfred Hitchcock Presents - The equalizer",
+      "folder": "03 x 19 Alfred Hitchcock Presents - The equalizer",
+      "title": "03 x 19 Alfred Hitchcock Presents - The equalizer",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 19 Alfred Hitchcock Presents - The equalizer/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2019%20Alfred%20Hitchcock%20Presents%20-%20The%20equalizer/index.m3u8",
+      "thumbnail": "03 x 19 Alfred Hitchcock Presents - The equalizer/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2019%20Alfred%20Hitchcock%20Presents%20-%20The%20equalizer/thumb.jpg",
+      "duration": 1565.48,
+      "durationLabel": "26:05",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 157.38,
+      "createdAt": "2026-12-21T15:15:21Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
