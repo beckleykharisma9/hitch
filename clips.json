@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T16:16:08Z",
-  "count": 123,
+  "generatedAt": "2026-12-21T16:18:35Z",
+  "count": 124,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -2793,6 +2793,35 @@
           "label": "Default",
           "src": "S04E06 Design For Love/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E06%20Design%20For%20Love/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "S04E07 Man With A Problem",
+      "folder": "S04E07 Man With A Problem",
+      "title": "S04E07 Man With A Problem",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "S04E07 Man With A Problem/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E07%20Man%20With%20A%20Problem/index.m3u8",
+      "thumbnail": "S04E07 Man With A Problem/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E07%20Man%20With%20A%20Problem/thumb.jpg",
+      "duration": 1563.61,
+      "durationLabel": "26:04",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 132.33,
+      "createdAt": "2026-12-21T16:17:44Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "S04E07 Man With A Problem/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E07%20Man%20With%20A%20Problem/subs/default.vtt",
           "default": true
         }
       ]
