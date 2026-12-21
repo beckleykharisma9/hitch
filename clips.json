@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T17:32:12Z",
-  "count": 153,
+  "generatedAt": "2026-12-21T17:33:10Z",
+  "count": 154,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3666,6 +3666,25 @@
           "default": true
         }
       ]
+    },
+    {
+      "id": "The Thrilling Art Of Alfred Hitchcock",
+      "folder": "The Thrilling Art Of Alfred Hitchcock",
+      "title": "The Thrilling Art Of Alfred Hitchcock",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-5",
+      "branch": "main",
+      "src": "The Thrilling Art Of Alfred Hitchcock/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/The%20Thrilling%20Art%20Of%20Alfred%20Hitchcock/index.m3u8",
+      "thumbnail": "The Thrilling Art Of Alfred Hitchcock/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/The%20Thrilling%20Art%20Of%20Alfred%20Hitchcock/thumb.jpg",
+      "duration": 384.97,
+      "durationLabel": "06:25",
+      "segments": 39,
+      "fileCount": 42,
+      "sizeMB": 37.49,
+      "createdAt": "2026-12-21T17:32:39Z"
     }
   ],
   "sortOrder": "asc"
