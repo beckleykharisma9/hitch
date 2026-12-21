@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:24:45Z",
-  "count": 101,
+  "generatedAt": "2026-12-21T15:27:05Z",
+  "count": 102,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -446,6 +446,25 @@
       "fileCount": 160,
       "sizeMB": 98.24,
       "createdAt": "2026-12-21T15:23:58Z"
+    },
+    {
+      "id": "03 x 24 Alfred Hitchcock Presents - The foghorn",
+      "folder": "03 x 24 Alfred Hitchcock Presents - The foghorn",
+      "title": "03 x 24 Alfred Hitchcock Presents - The foghorn",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 24 Alfred Hitchcock Presents - The foghorn/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2024%20Alfred%20Hitchcock%20Presents%20-%20The%20foghorn/index.m3u8",
+      "thumbnail": "03 x 24 Alfred Hitchcock Presents - The foghorn/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2024%20Alfred%20Hitchcock%20Presents%20-%20The%20foghorn/thumb.jpg",
+      "duration": 1516.1,
+      "durationLabel": "25:16",
+      "segments": 152,
+      "fileCount": 155,
+      "sizeMB": 130.55,
+      "createdAt": "2026-12-21T15:26:14Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
