@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:30:57Z",
-  "count": 76,
+  "generatedAt": "2026-12-21T14:33:03Z",
+  "count": 77,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1843,6 +1843,25 @@
       "fileCount": 162,
       "sizeMB": 98.18,
       "createdAt": "2026-12-21T14:30:14Z"
+    },
+    {
+      "id": "AH_Presents_S2E8_Conversation over a corpse",
+      "folder": "AH_Presents_S2E8_Conversation over a corpse",
+      "title": "AH_Presents_S2E8_Conversation over a corpse",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "AH_Presents_S2E8_Conversation over a corpse/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E8_Conversation%20over%20a%20corpse/index.m3u8",
+      "thumbnail": "AH_Presents_S2E8_Conversation over a corpse/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E8_Conversation%20over%20a%20corpse/thumb.jpg",
+      "duration": 1498.91,
+      "durationLabel": "24:59",
+      "segments": 150,
+      "fileCount": 153,
+      "sizeMB": 118.35,
+      "createdAt": "2026-12-21T14:32:18Z"
     }
   ],
   "sortOrder": "asc"
