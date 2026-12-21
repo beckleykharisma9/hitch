@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T22:56:46Z",
-  "count": 262,
+  "generatedAt": "2026-12-21T22:59:51Z",
+  "count": 263,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -5751,6 +5751,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S07E34.DVDRip.x264-BATEMAN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-11/main/Alfred.Hitchcock.Presents.S07E34.DVDRip.x264-BATEMAN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S07E35.DVDRip.x264-BATEMAN",
+      "folder": "Alfred.Hitchcock.Presents.S07E35.DVDRip.x264-BATEMAN",
+      "title": "Alfred.Hitchcock.Presents.S07E35.DVDRip.x264-BATEMAN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-11",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S07E35.DVDRip.x264-BATEMAN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-11/main/Alfred.Hitchcock.Presents.S07E35.DVDRip.x264-BATEMAN/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S07E35.DVDRip.x264-BATEMAN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-11/main/Alfred.Hitchcock.Presents.S07E35.DVDRip.x264-BATEMAN/thumb.jpg",
+      "duration": 1460.84,
+      "durationLabel": "24:21",
+      "segments": 146,
+      "fileCount": 150,
+      "sizeMB": 402.53,
+      "createdAt": "2026-12-21T22:58:01Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S07E35.DVDRip.x264-BATEMAN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-11/main/Alfred.Hitchcock.Presents.S07E35.DVDRip.x264-BATEMAN/subs/default.vtt",
           "default": true
         }
       ]
