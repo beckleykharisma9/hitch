@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T16:23:34Z",
-  "count": 126,
+  "generatedAt": "2026-12-21T16:25:59Z",
+  "count": 127,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -2880,6 +2880,35 @@
           "label": "Default",
           "src": "S04E09 Murder Me Twice/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E09%20Murder%20Me%20Twice/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "S04E10 Tea Time",
+      "folder": "S04E10 Tea Time",
+      "title": "S04E10 Tea Time",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-5",
+      "branch": "main",
+      "src": "S04E10 Tea Time/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E10%20Tea%20Time/index.m3u8",
+      "thumbnail": "S04E10 Tea Time/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E10%20Tea%20Time/thumb.jpg",
+      "duration": 1502.88,
+      "durationLabel": "25:03",
+      "segments": 151,
+      "fileCount": 155,
+      "sizeMB": 136.3,
+      "createdAt": "2026-12-21T16:25:07Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "S04E10 Tea Time/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E10%20Tea%20Time/subs/default.vtt",
           "default": true
         }
       ]
