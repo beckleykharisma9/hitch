@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T20:16:03Z",
-  "count": 217,
+  "generatedAt": "2026-12-21T20:19:03Z",
+  "count": 218,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -4446,6 +4446,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S06E27.Deathmate.DVDRip.x264-HANDJOB/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E27.Deathmate.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S06E28.Gratitude.DVDRip.x264-HANDJOB",
+      "folder": "Alfred.Hitchcock.Presents.S06E28.Gratitude.DVDRip.x264-HANDJOB",
+      "title": "Alfred.Hitchcock.Presents.S06E28.Gratitude.DVDRip.x264-HANDJOB",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-8",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S06E28.Gratitude.DVDRip.x264-HANDJOB/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E28.Gratitude.DVDRip.x264-HANDJOB/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S06E28.Gratitude.DVDRip.x264-HANDJOB/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E28.Gratitude.DVDRip.x264-HANDJOB/thumb.jpg",
+      "duration": 1472.64,
+      "durationLabel": "24:33",
+      "segments": 147,
+      "fileCount": 151,
+      "sizeMB": 409.84,
+      "createdAt": "2026-12-21T20:17:18Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S06E28.Gratitude.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E28.Gratitude.DVDRip.x264-HANDJOB/subs/default.vtt",
           "default": true
         }
       ]
