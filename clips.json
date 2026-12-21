@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T13:32:44Z",
-  "count": 49,
+  "generatedAt": "2026-12-21T13:34:55Z",
+  "count": 50,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1330,6 +1330,25 @@
       "fileCount": 159,
       "sizeMB": 150.24,
       "createdAt": "2026-12-21T13:31:54Z"
+    },
+    {
+      "id": "AH_Presents_S2E14_John Brown's body",
+      "folder": "AH_Presents_S2E14_John Brown's body",
+      "title": "AH_Presents_S2E14_John Brown's body",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S2E14_John Brown's body/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E14_John%20Brown%27s%20body/index.m3u8",
+      "thumbnail": "AH_Presents_S2E14_John Brown's body/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E14_John%20Brown%27s%20body/thumb.jpg",
+      "duration": 1496.2,
+      "durationLabel": "24:56",
+      "segments": 150,
+      "fileCount": 153,
+      "sizeMB": 115.35,
+      "createdAt": "2026-12-21T13:34:13Z"
     }
   ],
   "sortOrder": "asc"
