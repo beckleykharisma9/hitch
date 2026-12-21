@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:41:49Z",
-  "count": 188,
+  "generatedAt": "2026-12-21T18:43:48Z",
+  "count": 189,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3605,6 +3605,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x36 - Letter of Credit.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred%20Hitchcock%20Presents%20-%2005x36%20-%20Letter%20of%20Credit.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x37 - Escape to Sonoita.EN",
+      "folder": "Alfred Hitchcock Presents - 05x37 - Escape to Sonoita.EN",
+      "title": "Alfred Hitchcock Presents - 05x37 - Escape to Sonoita.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-7",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x37 - Escape to Sonoita.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred%20Hitchcock%20Presents%20-%2005x37%20-%20Escape%20to%20Sonoita.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x37 - Escape to Sonoita.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred%20Hitchcock%20Presents%20-%2005x37%20-%20Escape%20to%20Sonoita.EN/thumb.jpg",
+      "duration": 1616.03,
+      "durationLabel": "26:56",
+      "segments": 162,
+      "fileCount": 166,
+      "sizeMB": 328.52,
+      "createdAt": "2026-12-21T18:42:23Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x37 - Escape to Sonoita.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred%20Hitchcock%20Presents%20-%2005x37%20-%20Escape%20to%20Sonoita.EN/subs/default.vtt",
           "default": true
         }
       ]
