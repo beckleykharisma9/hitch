@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T13:08:24Z",
-  "count": 38,
+  "generatedAt": "2026-12-21T13:11:10Z",
+  "count": 39,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1108,6 +1108,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E38_The_creeper/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E38_The_creeper/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E39_Momentum",
+      "folder": "AH_Presents_S1E39_Momentum",
+      "title": "AH_Presents_S1E39_Momentum",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S1E39_Momentum/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E39_Momentum/index.m3u8",
+      "thumbnail": "AH_Presents_S1E39_Momentum/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E39_Momentum/thumb.jpg",
+      "duration": 1505.94,
+      "durationLabel": "25:06",
+      "segments": 151,
+      "fileCount": 155,
+      "sizeMB": 145.41,
+      "createdAt": "2026-12-21T13:09:58Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E39_Momentum/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E39_Momentum/subs/default.vtt",
           "default": true
         }
       ]
