@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T19:09:42Z",
-  "count": 198,
+  "generatedAt": "2026-12-21T19:12:52Z",
+  "count": 199,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3895,6 +3895,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S06E08.Youth.and.Beauty.DVDRip.x264-HANDJOB/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E08.Youth.and.Beauty.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S06E09.The.Money.DVDRip.x264-HANDJOB",
+      "folder": "Alfred.Hitchcock.Presents.S06E09.The.Money.DVDRip.x264-HANDJOB",
+      "title": "Alfred.Hitchcock.Presents.S06E09.The.Money.DVDRip.x264-HANDJOB",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-7",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S06E09.The.Money.DVDRip.x264-HANDJOB/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E09.The.Money.DVDRip.x264-HANDJOB/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S06E09.The.Money.DVDRip.x264-HANDJOB/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E09.The.Money.DVDRip.x264-HANDJOB/thumb.jpg",
+      "duration": 1475.56,
+      "durationLabel": "24:36",
+      "segments": 147,
+      "fileCount": 151,
+      "sizeMB": 427.19,
+      "createdAt": "2026-12-21T19:11:07Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S06E09.The.Money.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E09.The.Money.DVDRip.x264-HANDJOB/subs/default.vtt",
           "default": true
         }
       ]
