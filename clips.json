@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T13:05:49Z",
-  "count": 37,
+  "generatedAt": "2026-12-21T13:08:24Z",
+  "count": 38,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1079,6 +1079,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E37_Decoy/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E37_Decoy/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E38_The_creeper",
+      "folder": "AH_Presents_S1E38_The_creeper",
+      "title": "AH_Presents_S1E38_The_creeper",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S1E38_The_creeper/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E38_The_creeper/index.m3u8",
+      "thumbnail": "AH_Presents_S1E38_The_creeper/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E38_The_creeper/thumb.jpg",
+      "duration": 1533.33,
+      "durationLabel": "25:33",
+      "segments": 154,
+      "fileCount": 158,
+      "sizeMB": 159.68,
+      "createdAt": "2026-12-21T13:07:32Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E38_The_creeper/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E38_The_creeper/subs/default.vtt",
           "default": true
         }
       ]
