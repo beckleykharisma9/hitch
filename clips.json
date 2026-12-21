@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T11:38:35Z",
-  "count": 5,
+  "generatedAt": "2026-12-21T11:40:58Z",
+  "count": 6,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -151,6 +151,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E05_Into_thin_air/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E05_Into_thin_air/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E06_Salvage",
+      "folder": "AH_Presents_S1E06_Salvage",
+      "title": "AH_Presents_S1E06_Salvage",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E06_Salvage/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E06_Salvage/index.m3u8",
+      "thumbnail": "AH_Presents_S1E06_Salvage/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E06_Salvage/thumb.jpg",
+      "duration": 1540.81,
+      "durationLabel": "25:41",
+      "segments": 155,
+      "fileCount": 159,
+      "sizeMB": 151.08,
+      "createdAt": "2026-12-21T11:40:14Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E06_Salvage/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E06_Salvage/subs/default.vtt",
           "default": true
         }
       ]
