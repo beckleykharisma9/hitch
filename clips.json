@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:56:11Z",
-  "count": 88,
+  "generatedAt": "2026-12-21T14:58:26Z",
+  "count": 89,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -199,6 +199,25 @@
       "fileCount": 161,
       "sizeMB": 128.85,
       "createdAt": "2026-12-21T14:55:19Z"
+    },
+    {
+      "id": "03 x 11 Alfred Hitchcock Presents - The deadly",
+      "folder": "03 x 11 Alfred Hitchcock Presents - The deadly",
+      "title": "03 x 11 Alfred Hitchcock Presents - The deadly",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "03 x 11 Alfred Hitchcock Presents - The deadly/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2011%20Alfred%20Hitchcock%20Presents%20-%20The%20deadly/index.m3u8",
+      "thumbnail": "03 x 11 Alfred Hitchcock Presents - The deadly/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2011%20Alfred%20Hitchcock%20Presents%20-%20The%20deadly/thumb.jpg",
+      "duration": 1553.3,
+      "durationLabel": "25:53",
+      "segments": 156,
+      "fileCount": 159,
+      "sizeMB": 124.69,
+      "createdAt": "2026-12-21T14:57:39Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
