@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T20:33:14Z",
-  "count": 222,
+  "generatedAt": "2026-12-21T20:36:43Z",
+  "count": 223,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -4591,6 +4591,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E32.Self.Defense.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S06E33.A.Secret.Life.DVDRip.x264-HANDJOB",
+      "folder": "Alfred.Hitchcock.Presents.S06E33.A.Secret.Life.DVDRip.x264-HANDJOB",
+      "title": "Alfred.Hitchcock.Presents.S06E33.A.Secret.Life.DVDRip.x264-HANDJOB",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-8",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S06E33.A.Secret.Life.DVDRip.x264-HANDJOB/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E33.A.Secret.Life.DVDRip.x264-HANDJOB/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S06E33.A.Secret.Life.DVDRip.x264-HANDJOB/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E33.A.Secret.Life.DVDRip.x264-HANDJOB/thumb.jpg",
+      "duration": 1461.67,
+      "durationLabel": "24:22",
+      "segments": 146,
+      "fileCount": 150,
+      "sizeMB": 429.94,
+      "createdAt": "2026-12-21T20:34:52Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S06E33.A.Secret.Life.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-8/main/Alfred.Hitchcock.Presents.S06E33.A.Secret.Life.DVDRip.x264-HANDJOB/subs/default.vtt",
           "default": true
         }
       ]
