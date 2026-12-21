@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:11:49Z",
-  "count": 67,
+  "generatedAt": "2026-12-21T14:13:54Z",
+  "count": 68,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1672,6 +1672,25 @@
       "fileCount": 155,
       "sizeMB": 119.69,
       "createdAt": "2026-12-21T14:11:02Z"
+    },
+    {
+      "id": "AH_Presents_S2E32_The hands of Mr",
+      "folder": "AH_Presents_S2E32_The hands of Mr",
+      "title": "AH_Presents_S2E32_The hands of Mr",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "AH_Presents_S2E32_The hands of Mr/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E32_The%20hands%20of%20Mr/index.m3u8",
+      "thumbnail": "AH_Presents_S2E32_The hands of Mr/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E32_The%20hands%20of%20Mr/thumb.jpg",
+      "duration": 1554.6,
+      "durationLabel": "25:55",
+      "segments": 156,
+      "fileCount": 159,
+      "sizeMB": 89.99,
+      "createdAt": "2026-12-21T14:13:13Z"
     }
   ],
   "sortOrder": "asc"
