@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T12:17:10Z",
-  "count": 21,
+  "generatedAt": "2026-12-21T12:19:40Z",
+  "count": 22,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -615,6 +615,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E21_Safe_conduct/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E21_Safe_conduct/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E22_Place_of_shadows",
+      "folder": "AH_Presents_S1E22_Place_of_shadows",
+      "title": "AH_Presents_S1E22_Place_of_shadows",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E22_Place_of_shadows/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E22_Place_of_shadows/index.m3u8",
+      "thumbnail": "AH_Presents_S1E22_Place_of_shadows/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E22_Place_of_shadows/thumb.jpg",
+      "duration": 1549.28,
+      "durationLabel": "25:49",
+      "segments": 155,
+      "fileCount": 159,
+      "sizeMB": 115.9,
+      "createdAt": "2026-12-21T12:18:56Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E22_Place_of_shadows/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E22_Place_of_shadows/subs/default.vtt",
           "default": true
         }
       ]
