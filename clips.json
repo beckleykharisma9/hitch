@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:37:24Z",
-  "count": 79,
+  "generatedAt": "2026-12-21T14:39:29Z",
+  "count": 80,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -28,6 +28,25 @@
       "fileCount": 158,
       "sizeMB": 99.67,
       "createdAt": "2026-12-21T14:36:39Z"
+    },
+    {
+      "id": "03 x 02 Alfred Hitchcock Presents - Mail order prophet",
+      "folder": "03 x 02 Alfred Hitchcock Presents - Mail order prophet",
+      "title": "03 x 02 Alfred Hitchcock Presents - Mail order prophet",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "03 x 02 Alfred Hitchcock Presents - Mail order prophet/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2002%20Alfred%20Hitchcock%20Presents%20-%20Mail%20order%20prophet/index.m3u8",
+      "thumbnail": "03 x 02 Alfred Hitchcock Presents - Mail order prophet/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2002%20Alfred%20Hitchcock%20Presents%20-%20Mail%20order%20prophet/thumb.jpg",
+      "duration": 1533.45,
+      "durationLabel": "25:33",
+      "segments": 154,
+      "fileCount": 157,
+      "sizeMB": 93.14,
+      "createdAt": "2026-12-21T14:38:43Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
