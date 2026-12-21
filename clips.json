@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T22:48:03Z",
-  "count": 259,
+  "generatedAt": "2026-12-21T22:50:43Z",
+  "count": 260,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -5664,6 +5664,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S07E31.DVDRip.x264-BATEMAN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-10/main/Alfred.Hitchcock.Presents.S07E31.DVDRip.x264-BATEMAN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S07E32.DVDRip.x264-BATEMAN",
+      "folder": "Alfred.Hitchcock.Presents.S07E32.DVDRip.x264-BATEMAN",
+      "title": "Alfred.Hitchcock.Presents.S07E32.DVDRip.x264-BATEMAN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-10",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S07E32.DVDRip.x264-BATEMAN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-10/main/Alfred.Hitchcock.Presents.S07E32.DVDRip.x264-BATEMAN/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S07E32.DVDRip.x264-BATEMAN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-10/main/Alfred.Hitchcock.Presents.S07E32.DVDRip.x264-BATEMAN/thumb.jpg",
+      "duration": 1464.24,
+      "durationLabel": "24:24",
+      "segments": 146,
+      "fileCount": 150,
+      "sizeMB": 344.89,
+      "createdAt": "2026-12-21T22:49:10Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S07E32.DVDRip.x264-BATEMAN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-10/main/Alfred.Hitchcock.Presents.S07E32.DVDRip.x264-BATEMAN/subs/default.vtt",
           "default": true
         }
       ]
