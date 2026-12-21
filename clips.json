@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:03:19Z",
-  "count": 63,
+  "generatedAt": "2026-12-21T14:05:19Z",
+  "count": 64,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1596,6 +1596,25 @@
       "fileCount": 167,
       "sizeMB": 97.65,
       "createdAt": "2026-12-21T14:02:35Z"
+    },
+    {
+      "id": "AH_Presents_S2E28_One more mile to go",
+      "folder": "AH_Presents_S2E28_One more mile to go",
+      "title": "AH_Presents_S2E28_One more mile to go",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "AH_Presents_S2E28_One more mile to go/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E28_One%20more%20mile%20to%20go/index.m3u8",
+      "thumbnail": "AH_Presents_S2E28_One more mile to go/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E28_One%20more%20mile%20to%20go/thumb.jpg",
+      "duration": 1509.51,
+      "durationLabel": "25:10",
+      "segments": 151,
+      "fileCount": 154,
+      "sizeMB": 84.13,
+      "createdAt": "2026-12-21T14:04:33Z"
     }
   ],
   "sortOrder": "asc"
