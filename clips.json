@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T16:05:24Z",
-  "count": 119,
+  "generatedAt": "2026-12-21T16:08:11Z",
+  "count": 120,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -2677,6 +2677,35 @@
           "label": "Default",
           "src": "S04E02 Don't Interrupt/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E02%20Don%27t%20Interrupt/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "S04E03 The Jokester",
+      "folder": "S04E03 The Jokester",
+      "title": "S04E03 The Jokester",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "S04E03 The Jokester/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E03%20The%20Jokester/index.m3u8",
+      "thumbnail": "S04E03 The Jokester/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E03%20The%20Jokester/thumb.jpg",
+      "duration": 1544.67,
+      "durationLabel": "25:45",
+      "segments": 155,
+      "fileCount": 159,
+      "sizeMB": 212.83,
+      "createdAt": "2026-12-21T16:07:08Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "S04E03 The Jokester/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E03%20The%20Jokester/subs/default.vtt",
           "default": true
         }
       ]
