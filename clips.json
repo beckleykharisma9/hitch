@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:18:21Z",
-  "count": 70,
+  "generatedAt": "2026-12-21T14:20:34Z",
+  "count": 71,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1729,6 +1729,25 @@
       "fileCount": 159,
       "sizeMB": 128.84,
       "createdAt": "2026-12-21T14:17:35Z"
+    },
+    {
+      "id": "AH_Presents_S2E35_The West Warlock time capsule",
+      "folder": "AH_Presents_S2E35_The West Warlock time capsule",
+      "title": "AH_Presents_S2E35_The West Warlock time capsule",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "AH_Presents_S2E35_The West Warlock time capsule/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E35_The%20West%20Warlock%20time%20capsule/index.m3u8",
+      "thumbnail": "AH_Presents_S2E35_The West Warlock time capsule/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E35_The%20West%20Warlock%20time%20capsule/thumb.jpg",
+      "duration": 1534.41,
+      "durationLabel": "25:34",
+      "segments": 154,
+      "fileCount": 157,
+      "sizeMB": 122.23,
+      "createdAt": "2026-12-21T14:19:45Z"
     }
   ],
   "sortOrder": "asc"
