@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:22:40Z",
-  "count": 100,
+  "generatedAt": "2026-12-21T15:24:45Z",
+  "count": 101,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -427,6 +427,25 @@
       "fileCount": 155,
       "sizeMB": 91.53,
       "createdAt": "2026-12-21T15:21:54Z"
+    },
+    {
+      "id": "03 x 23 Alfred Hitchcock Presents - The right kind of house",
+      "folder": "03 x 23 Alfred Hitchcock Presents - The right kind of house",
+      "title": "03 x 23 Alfred Hitchcock Presents - The right kind of house",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 23 Alfred Hitchcock Presents - The right kind of house/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2023%20Alfred%20Hitchcock%20Presents%20-%20The%20right%20kind%20of%20house/index.m3u8",
+      "thumbnail": "03 x 23 Alfred Hitchcock Presents - The right kind of house/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2023%20Alfred%20Hitchcock%20Presents%20-%20The%20right%20kind%20of%20house/thumb.jpg",
+      "duration": 1566.98,
+      "durationLabel": "26:07",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 98.24,
+      "createdAt": "2026-12-21T15:23:58Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
