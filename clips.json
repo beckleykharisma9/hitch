@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T19:15:56Z",
-  "count": 200,
+  "generatedAt": "2026-12-21T19:19:16Z",
+  "count": 201,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3953,6 +3953,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S06E10.Sybilla.DVDRip.x264-HANDJOB/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E10.Sybilla.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S06E11.The.Man.with.Two.Faces.DVDRip.x264-HANDJOB",
+      "folder": "Alfred.Hitchcock.Presents.S06E11.The.Man.with.Two.Faces.DVDRip.x264-HANDJOB",
+      "title": "Alfred.Hitchcock.Presents.S06E11.The.Man.with.Two.Faces.DVDRip.x264-HANDJOB",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-7",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S06E11.The.Man.with.Two.Faces.DVDRip.x264-HANDJOB/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E11.The.Man.with.Two.Faces.DVDRip.x264-HANDJOB/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S06E11.The.Man.with.Two.Faces.DVDRip.x264-HANDJOB/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E11.The.Man.with.Two.Faces.DVDRip.x264-HANDJOB/thumb.jpg",
+      "duration": 1464.63,
+      "durationLabel": "24:25",
+      "segments": 147,
+      "fileCount": 151,
+      "sizeMB": 393.64,
+      "createdAt": "2026-12-21T19:17:18Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S06E11.The.Man.with.Two.Faces.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E11.The.Man.with.Two.Faces.DVDRip.x264-HANDJOB/subs/default.vtt",
           "default": true
         }
       ]
