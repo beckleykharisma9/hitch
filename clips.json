@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:20:36Z",
-  "count": 99,
+  "generatedAt": "2026-12-21T15:22:40Z",
+  "count": 100,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -408,6 +408,25 @@
       "fileCount": 158,
       "sizeMB": 121.69,
       "createdAt": "2026-12-21T15:19:49Z"
+    },
+    {
+      "id": "03 x 22 Alfred Hitchcock Presents - The return of the hero",
+      "folder": "03 x 22 Alfred Hitchcock Presents - The return of the hero",
+      "title": "03 x 22 Alfred Hitchcock Presents - The return of the hero",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 22 Alfred Hitchcock Presents - The return of the hero/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2022%20Alfred%20Hitchcock%20Presents%20-%20The%20return%20of%20the%20hero/index.m3u8",
+      "thumbnail": "03 x 22 Alfred Hitchcock Presents - The return of the hero/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2022%20Alfred%20Hitchcock%20Presents%20-%20The%20return%20of%20the%20hero/thumb.jpg",
+      "duration": 1512.6,
+      "durationLabel": "25:13",
+      "segments": 152,
+      "fileCount": 155,
+      "sizeMB": 91.53,
+      "createdAt": "2026-12-21T15:21:54Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
