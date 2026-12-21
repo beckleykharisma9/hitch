@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T17:16:44Z",
-  "count": 147,
+  "generatedAt": "2026-12-21T17:19:00Z",
+  "count": 148,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3489,6 +3489,35 @@
           "label": "Default",
           "src": "S04E30 A Night With The Boys/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E30%20A%20Night%20With%20The%20Boys/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "S04E31 Your Witness",
+      "folder": "S04E31 Your Witness",
+      "title": "S04E31 Your Witness",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-5",
+      "branch": "main",
+      "src": "S04E31 Your Witness/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E31%20Your%20Witness/index.m3u8",
+      "thumbnail": "S04E31 Your Witness/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E31%20Your%20Witness/thumb.jpg",
+      "duration": 1473.89,
+      "durationLabel": "24:34",
+      "segments": 148,
+      "fileCount": 152,
+      "sizeMB": 141.02,
+      "createdAt": "2026-12-21T17:18:08Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "S04E31 Your Witness/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E31%20Your%20Witness/subs/default.vtt",
           "default": true
         }
       ]
