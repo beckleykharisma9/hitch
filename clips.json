@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T19:38:33Z",
-  "count": 207,
+  "generatedAt": "2026-12-21T19:42:03Z",
+  "count": 208,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -4156,6 +4156,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S06E17.The.Last.Escape.DVDRip.x264-HANDJOB/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E17.The.Last.Escape.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB",
+      "folder": "Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB",
+      "title": "Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-7",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB/thumb.jpg",
+      "duration": 1462.5,
+      "durationLabel": "24:22",
+      "segments": 147,
+      "fileCount": 151,
+      "sizeMB": 451.41,
+      "createdAt": "2026-12-21T19:39:54Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-7/main/Alfred.Hitchcock.Presents.S06E18.The.Greatest.Monster.of.Them.All.DVDRip.x264-HANDJOB/subs/default.vtt",
           "default": true
         }
       ]
