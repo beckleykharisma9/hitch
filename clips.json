@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T12:52:35Z",
-  "count": 32,
+  "generatedAt": "2026-12-21T12:54:57Z",
+  "count": 33,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -934,6 +934,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E32_The_baby_sitter/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E32_The_baby_sitter/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E33_The_belfry",
+      "folder": "AH_Presents_S1E33_The_belfry",
+      "title": "AH_Presents_S1E33_The_belfry",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S1E33_The_belfry/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E33_The_belfry/index.m3u8",
+      "thumbnail": "AH_Presents_S1E33_The_belfry/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E33_The_belfry/thumb.jpg",
+      "duration": 1557.99,
+      "durationLabel": "25:58",
+      "segments": 156,
+      "fileCount": 160,
+      "sizeMB": 129.81,
+      "createdAt": "2026-12-21T12:54:07Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E33_The_belfry/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E33_The_belfry/subs/default.vtt",
           "default": true
         }
       ]
