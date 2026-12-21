@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T21:38:41Z",
-  "count": 240,
+  "generatedAt": "2026-12-21T21:42:01Z",
+  "count": 241,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -5113,6 +5113,35 @@
           "label": "Default",
           "src": "Alfred.Hitchcock.Presents.S07E12.DVDRip.x264-BATEMAN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E12.DVDRip.x264-BATEMAN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred.Hitchcock.Presents.S07E13.DVDRip.x264-BATEMAN",
+      "folder": "Alfred.Hitchcock.Presents.S07E13.DVDRip.x264-BATEMAN",
+      "title": "Alfred.Hitchcock.Presents.S07E13.DVDRip.x264-BATEMAN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-9",
+      "branch": "main",
+      "src": "Alfred.Hitchcock.Presents.S07E13.DVDRip.x264-BATEMAN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E13.DVDRip.x264-BATEMAN/index.m3u8",
+      "thumbnail": "Alfred.Hitchcock.Presents.S07E13.DVDRip.x264-BATEMAN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E13.DVDRip.x264-BATEMAN/thumb.jpg",
+      "duration": 1460.64,
+      "durationLabel": "24:21",
+      "segments": 146,
+      "fileCount": 150,
+      "sizeMB": 406.67,
+      "createdAt": "2026-12-21T21:39:51Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S07E13.DVDRip.x264-BATEMAN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E13.DVDRip.x264-BATEMAN/subs/default.vtt",
           "default": true
         }
       ]
