@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T17:29:28Z",
-  "count": 152,
+  "generatedAt": "2026-12-21T17:32:12Z",
+  "count": 153,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3634,6 +3634,35 @@
           "label": "Default",
           "src": "S04E35 Touche/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E35%20Touche/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "S04E36 Invitation To An Accident",
+      "folder": "S04E36 Invitation To An Accident",
+      "title": "S04E36 Invitation To An Accident",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-5",
+      "branch": "main",
+      "src": "S04E36 Invitation To An Accident/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E36%20Invitation%20To%20An%20Accident/index.m3u8",
+      "thumbnail": "S04E36 Invitation To An Accident/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E36%20Invitation%20To%20An%20Accident/thumb.jpg",
+      "duration": 1562.94,
+      "durationLabel": "26:03",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 131.26,
+      "createdAt": "2026-12-21T17:31:18Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "S04E36 Invitation To An Accident/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/S04E36%20Invitation%20To%20An%20Accident/subs/default.vtt",
           "default": true
         }
       ]
