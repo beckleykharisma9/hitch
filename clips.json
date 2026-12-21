@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T17:33:10Z",
-  "count": 154,
+  "generatedAt": "2026-12-21T17:35:10Z",
+  "count": 155,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -2622,6 +2622,35 @@
       "fileCount": 158,
       "sizeMB": 100.55,
       "createdAt": "2026-12-21T14:34:32Z"
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x01 - Arthur.EN.EN",
+      "folder": "Alfred Hitchcock Presents - 05x01 - Arthur.EN.EN",
+      "title": "Alfred Hitchcock Presents - 05x01 - Arthur.EN.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-5",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x01 - Arthur.EN.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/Alfred%20Hitchcock%20Presents%20-%2005x01%20-%20Arthur.EN.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x01 - Arthur.EN.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/Alfred%20Hitchcock%20Presents%20-%2005x01%20-%20Arthur.EN.EN/thumb.jpg",
+      "duration": 1567.65,
+      "durationLabel": "26:08",
+      "segments": 156,
+      "fileCount": 160,
+      "sizeMB": 328.41,
+      "createdAt": "2026-12-21T17:33:46Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x01 - Arthur.EN.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-5/main/Alfred%20Hitchcock%20Presents%20-%2005x01%20-%20Arthur.EN.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
     },
     {
       "id": "S04E01 Poison",
