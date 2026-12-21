@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T11:36:06Z",
-  "count": 4,
+  "generatedAt": "2026-12-21T11:38:35Z",
+  "count": 5,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -122,6 +122,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E04_Don_t_come_back_alive/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E04_Don_t_come_back_alive/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E05_Into_thin_air",
+      "folder": "AH_Presents_S1E05_Into_thin_air",
+      "title": "AH_Presents_S1E05_Into_thin_air",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E05_Into_thin_air/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E05_Into_thin_air/index.m3u8",
+      "thumbnail": "AH_Presents_S1E05_Into_thin_air/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E05_Into_thin_air/thumb.jpg",
+      "duration": 1558.62,
+      "durationLabel": "25:59",
+      "segments": 156,
+      "fileCount": 160,
+      "sizeMB": 125.46,
+      "createdAt": "2026-12-21T11:37:53Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E05_Into_thin_air/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E05_Into_thin_air/subs/default.vtt",
           "default": true
         }
       ]
