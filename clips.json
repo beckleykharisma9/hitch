@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:16:14Z",
-  "count": 97,
+  "generatedAt": "2026-12-21T15:18:29Z",
+  "count": 98,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -370,6 +370,25 @@
       "fileCount": 160,
       "sizeMB": 157.38,
       "createdAt": "2026-12-21T15:15:21Z"
+    },
+    {
+      "id": "03 x 20 Alfred Hitchcock Presents - On the nose",
+      "folder": "03 x 20 Alfred Hitchcock Presents - On the nose",
+      "title": "03 x 20 Alfred Hitchcock Presents - On the nose",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 20 Alfred Hitchcock Presents - On the nose/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2020%20Alfred%20Hitchcock%20Presents%20-%20On%20the%20nose/index.m3u8",
+      "thumbnail": "03 x 20 Alfred Hitchcock Presents - On the nose/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2020%20Alfred%20Hitchcock%20Presents%20-%20On%20the%20nose/thumb.jpg",
+      "duration": 1566.32,
+      "durationLabel": "26:06",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 158.05,
+      "createdAt": "2026-12-21T15:17:35Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
