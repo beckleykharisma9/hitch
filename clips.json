@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:09:04Z",
-  "count": 172,
+  "generatedAt": "2026-12-21T18:11:13Z",
+  "count": 173,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3141,6 +3141,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x18 - Backward, Turn Backward.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x18%20-%20Backward%2C%20Turn%20Backward.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x19 - Not the Running Type.EN",
+      "folder": "Alfred Hitchcock Presents - 05x19 - Not the Running Type.EN",
+      "title": "Alfred Hitchcock Presents - 05x19 - Not the Running Type.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x19 - Not the Running Type.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x19%20-%20Not%20the%20Running%20Type.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x19 - Not the Running Type.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x19%20-%20Not%20the%20Running%20Type.EN/thumb.jpg",
+      "duration": 1540.62,
+      "durationLabel": "25:41",
+      "segments": 154,
+      "fileCount": 158,
+      "sizeMB": 328.61,
+      "createdAt": "2026-12-21T18:09:48Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x19 - Not the Running Type.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x19%20-%20Not%20the%20Running%20Type.EN/subs/default.vtt",
           "default": true
         }
       ]
