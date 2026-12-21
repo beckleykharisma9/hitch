@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T11:28:36Z",
-  "count": 1,
+  "generatedAt": "2026-12-21T11:31:11Z",
+  "count": 2,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -35,6 +35,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E01_Revenge/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E01_Revenge/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E02_Premonition",
+      "folder": "AH_Presents_S1E02_Premonition",
+      "title": "AH_Presents_S1E02_Premonition",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E02_Premonition/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E02_Premonition/index.m3u8",
+      "thumbnail": "AH_Presents_S1E02_Premonition/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E02_Premonition/thumb.jpg",
+      "duration": 1567.93,
+      "durationLabel": "26:08",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 150.57,
+      "createdAt": "2026-12-21T11:30:23Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E02_Premonition/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E02_Premonition/subs/default.vtt",
           "default": true
         }
       ]
