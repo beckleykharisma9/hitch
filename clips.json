@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:00:31Z",
-  "count": 90,
+  "generatedAt": "2026-12-21T15:02:44Z",
+  "count": 91,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -237,6 +237,25 @@
       "fileCount": 155,
       "sizeMB": 105.44,
       "createdAt": "2026-12-21T14:59:46Z"
+    },
+    {
+      "id": "03 x 13 Alfred Hitchcock Presents - Night of the execution",
+      "folder": "03 x 13 Alfred Hitchcock Presents - Night of the execution",
+      "title": "03 x 13 Alfred Hitchcock Presents - Night of the execution",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "03 x 13 Alfred Hitchcock Presents - Night of the execution/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2013%20Alfred%20Hitchcock%20Presents%20-%20Night%20of%20the%20execution/index.m3u8",
+      "thumbnail": "03 x 13 Alfred Hitchcock Presents - Night of the execution/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2013%20Alfred%20Hitchcock%20Presents%20-%20Night%20of%20the%20execution/thumb.jpg",
+      "duration": 1547.8,
+      "durationLabel": "25:48",
+      "segments": 155,
+      "fileCount": 158,
+      "sizeMB": 113.13,
+      "createdAt": "2026-12-21T15:01:57Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
