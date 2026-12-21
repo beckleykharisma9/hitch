@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:16:08Z",
-  "count": 69,
+  "generatedAt": "2026-12-21T14:18:21Z",
+  "count": 70,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1710,6 +1710,25 @@
       "fileCount": 157,
       "sizeMB": 134.21,
       "createdAt": "2026-12-21T14:15:20Z"
+    },
+    {
+      "id": "AH_Presents_S2E34_ Martha Mason, movie star",
+      "folder": "AH_Presents_S2E34_ Martha Mason, movie star",
+      "title": "AH_Presents_S2E34_ Martha Mason, movie star",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "AH_Presents_S2E34_ Martha Mason, movie star/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E34_%20Martha%20Mason%2C%20movie%20star/index.m3u8",
+      "thumbnail": "AH_Presents_S2E34_ Martha Mason, movie star/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E34_%20Martha%20Mason%2C%20movie%20star/thumb.jpg",
+      "duration": 1555.14,
+      "durationLabel": "25:55",
+      "segments": 156,
+      "fileCount": 159,
+      "sizeMB": 128.84,
+      "createdAt": "2026-12-21T14:17:35Z"
     }
   ],
   "sortOrder": "asc"
