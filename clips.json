@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:31:31Z",
-  "count": 104,
+  "generatedAt": "2026-12-21T15:33:44Z",
+  "count": 105,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -503,6 +503,25 @@
       "fileCount": 160,
       "sizeMB": 138.63,
       "createdAt": "2026-12-21T15:30:41Z"
+    },
+    {
+      "id": "03 x 27 Alfred Hitchcock Presents - Disappearing trick",
+      "folder": "03 x 27 Alfred Hitchcock Presents - Disappearing trick",
+      "title": "03 x 27 Alfred Hitchcock Presents - Disappearing trick",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 27 Alfred Hitchcock Presents - Disappearing trick/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2027%20Alfred%20Hitchcock%20Presents%20-%20Disappearing%20trick/index.m3u8",
+      "thumbnail": "03 x 27 Alfred Hitchcock Presents - Disappearing trick/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2027%20Alfred%20Hitchcock%20Presents%20-%20Disappearing%20trick/thumb.jpg",
+      "duration": 1568.15,
+      "durationLabel": "26:08",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 109.83,
+      "createdAt": "2026-12-21T15:32:55Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
