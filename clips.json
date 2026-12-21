@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T17:43:06Z",
-  "count": 159,
+  "generatedAt": "2026-12-21T17:45:01Z",
+  "count": 160,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -2764,6 +2764,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x05 - No Pain.EN.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x05%20-%20No%20Pain.EN.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x06 - Anniversary Gift.EN",
+      "folder": "Alfred Hitchcock Presents - 05x06 - Anniversary Gift.EN",
+      "title": "Alfred Hitchcock Presents - 05x06 - Anniversary Gift.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x06 - Anniversary Gift.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x06%20-%20Anniversary%20Gift.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x06 - Anniversary Gift.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x06%20-%20Anniversary%20Gift.EN/thumb.jpg",
+      "duration": 1551.8,
+      "durationLabel": "25:52",
+      "segments": 154,
+      "fileCount": 158,
+      "sizeMB": 328.45,
+      "createdAt": "2026-12-21T17:43:42Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x06 - Anniversary Gift.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x06%20-%20Anniversary%20Gift.EN/subs/default.vtt",
           "default": true
         }
       ]
