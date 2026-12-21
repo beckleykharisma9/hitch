@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T12:36:03Z",
-  "count": 25,
+  "generatedAt": "2026-12-21T12:38:30Z",
+  "count": 26,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -731,6 +731,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E25_There_was_an_old_woman/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E25_There_was_an_old_woman/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E26_Whodunit",
+      "folder": "AH_Presents_S1E26_Whodunit",
+      "title": "AH_Presents_S1E26_Whodunit",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E26_Whodunit/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E26_Whodunit/index.m3u8",
+      "thumbnail": "AH_Presents_S1E26_Whodunit/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E26_Whodunit/thumb.jpg",
+      "duration": 1536.8,
+      "durationLabel": "25:37",
+      "segments": 154,
+      "fileCount": 158,
+      "sizeMB": 130.71,
+      "createdAt": "2026-12-21T12:37:39Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E26_Whodunit/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E26_Whodunit/subs/default.vtt",
           "default": true
         }
       ]
