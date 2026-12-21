@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:37:58Z",
-  "count": 107,
+  "generatedAt": "2026-12-21T15:40:36Z",
+  "count": 108,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -560,6 +560,25 @@
       "fileCount": 160,
       "sizeMB": 115.14,
       "createdAt": "2026-12-21T15:37:09Z"
+    },
+    {
+      "id": "03 x 30 Alfred Hitchcock Presents - Death sentence",
+      "folder": "03 x 30 Alfred Hitchcock Presents - Death sentence",
+      "title": "03 x 30 Alfred Hitchcock Presents - Death sentence",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 30 Alfred Hitchcock Presents - Death sentence/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2030%20Alfred%20Hitchcock%20Presents%20-%20Death%20sentence/index.m3u8",
+      "thumbnail": "03 x 30 Alfred Hitchcock Presents - Death sentence/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2030%20Alfred%20Hitchcock%20Presents%20-%20Death%20sentence/thumb.jpg",
+      "duration": 1563.27,
+      "durationLabel": "26:03",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 174.94,
+      "createdAt": "2026-12-21T15:39:38Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
