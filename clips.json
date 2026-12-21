@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:26:43Z",
-  "count": 74,
+  "generatedAt": "2026-12-21T14:28:49Z",
+  "count": 75,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1805,6 +1805,25 @@
       "fileCount": 155,
       "sizeMB": 107.82,
       "createdAt": "2026-12-21T14:25:58Z"
+    },
+    {
+      "id": "AH_Presents_S2E39_The dangerous people",
+      "folder": "AH_Presents_S2E39_The dangerous people",
+      "title": "AH_Presents_S2E39_The dangerous people",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "AH_Presents_S2E39_The dangerous people/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E39_The%20dangerous%20people/index.m3u8",
+      "thumbnail": "AH_Presents_S2E39_The dangerous people/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/AH_Presents_S2E39_The%20dangerous%20people/thumb.jpg",
+      "duration": 1538.29,
+      "durationLabel": "25:38",
+      "segments": 154,
+      "fileCount": 157,
+      "sizeMB": 103.25,
+      "createdAt": "2026-12-21T14:28:05Z"
     }
   ],
   "sortOrder": "asc"
