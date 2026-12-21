@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:33:39Z",
-  "count": 184,
+  "generatedAt": "2026-12-21T18:35:38Z",
+  "count": 185,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3489,6 +3489,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x31 - I Can Take Care of Myself.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x31%20-%20I%20Can%20Take%20Care%20of%20Myself.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x32 - One Grave Too Many.EN",
+      "folder": "Alfred Hitchcock Presents - 05x32 - One Grave Too Many.EN",
+      "title": "Alfred Hitchcock Presents - 05x32 - One Grave Too Many.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x32 - One Grave Too Many.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x32%20-%20One%20Grave%20Too%20Many.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x32 - One Grave Too Many.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x32%20-%20One%20Grave%20Too%20Many.EN/thumb.jpg",
+      "duration": 1565.57,
+      "durationLabel": "26:06",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 328.48,
+      "createdAt": "2026-12-21T18:34:13Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x32 - One Grave Too Many.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x32%20-%20One%20Grave%20Too%20Many.EN/subs/default.vtt",
           "default": true
         }
       ]
