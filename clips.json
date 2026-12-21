@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T12:12:06Z",
-  "count": 19,
+  "generatedAt": "2026-12-21T12:14:44Z",
+  "count": 20,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -557,6 +557,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E19_The_derelicts/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E19_The_derelicts/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E20_And_so_died_Riabouchinska",
+      "folder": "AH_Presents_S1E20_And_so_died_Riabouchinska",
+      "title": "AH_Presents_S1E20_And_so_died_Riabouchinska",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-1",
+      "branch": "main",
+      "src": "AH_Presents_S1E20_And_so_died_Riabouchinska/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E20_And_so_died_Riabouchinska/index.m3u8",
+      "thumbnail": "AH_Presents_S1E20_And_so_died_Riabouchinska/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E20_And_so_died_Riabouchinska/thumb.jpg",
+      "duration": 1525.96,
+      "durationLabel": "25:26",
+      "segments": 153,
+      "fileCount": 157,
+      "sizeMB": 147.47,
+      "createdAt": "2026-12-21T12:13:54Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E20_And_so_died_Riabouchinska/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E20_And_so_died_Riabouchinska/subs/default.vtt",
           "default": true
         }
       ]
