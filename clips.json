@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:31:47Z",
-  "count": 183,
+  "generatedAt": "2026-12-21T18:33:39Z",
+  "count": 184,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3460,6 +3460,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x30 - Insomnia.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x30%20-%20Insomnia.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x31 - I Can Take Care of Myself.EN",
+      "folder": "Alfred Hitchcock Presents - 05x31 - I Can Take Care of Myself.EN",
+      "title": "Alfred Hitchcock Presents - 05x31 - I Can Take Care of Myself.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x31 - I Can Take Care of Myself.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x31%20-%20I%20Can%20Take%20Care%20of%20Myself.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x31 - I Can Take Care of Myself.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x31%20-%20I%20Can%20Take%20Care%20of%20Myself.EN/thumb.jpg",
+      "duration": 1573.78,
+      "durationLabel": "26:14",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 328.31,
+      "createdAt": "2026-12-21T18:32:21Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x31 - I Can Take Care of Myself.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x31%20-%20I%20Can%20Take%20Care%20of%20Myself.EN/subs/default.vtt",
           "default": true
         }
       ]
