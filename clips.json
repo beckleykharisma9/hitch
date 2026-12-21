@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:33:44Z",
-  "count": 105,
+  "generatedAt": "2026-12-21T15:35:48Z",
+  "count": 106,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -522,6 +522,25 @@
       "fileCount": 160,
       "sizeMB": 109.83,
       "createdAt": "2026-12-21T15:32:55Z"
+    },
+    {
+      "id": "03 x 28 Alfred Hitchcock Presents - Lamb to the slaughter",
+      "folder": "03 x 28 Alfred Hitchcock Presents - Lamb to the slaughter",
+      "title": "03 x 28 Alfred Hitchcock Presents - Lamb to the slaughter",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 28 Alfred Hitchcock Presents - Lamb to the slaughter/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2028%20Alfred%20Hitchcock%20Presents%20-%20Lamb%20to%20the%20slaughter/index.m3u8",
+      "thumbnail": "03 x 28 Alfred Hitchcock Presents - Lamb to the slaughter/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2028%20Alfred%20Hitchcock%20Presents%20-%20Lamb%20to%20the%20slaughter/thumb.jpg",
+      "duration": 1570.99,
+      "durationLabel": "26:11",
+      "segments": 158,
+      "fileCount": 161,
+      "sizeMB": 105.72,
+      "createdAt": "2026-12-21T15:35:01Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
