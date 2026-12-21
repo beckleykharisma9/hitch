@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T15:49:26Z",
-  "count": 112,
+  "generatedAt": "2026-12-21T15:51:38Z",
+  "count": 113,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -655,6 +655,25 @@
       "fileCount": 160,
       "sizeMB": 129.16,
       "createdAt": "2026-12-21T15:48:38Z"
+    },
+    {
+      "id": "03 x 35 Alfred Hitchcock Presents - Dip in the pool",
+      "folder": "03 x 35 Alfred Hitchcock Presents - Dip in the pool",
+      "title": "03 x 35 Alfred Hitchcock Presents - Dip in the pool",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "03 x 35 Alfred Hitchcock Presents - Dip in the pool/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2035%20Alfred%20Hitchcock%20Presents%20-%20Dip%20in%20the%20pool/index.m3u8",
+      "thumbnail": "03 x 35 Alfred Hitchcock Presents - Dip in the pool/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/03%20x%2035%20Alfred%20Hitchcock%20Presents%20-%20Dip%20in%20the%20pool/thumb.jpg",
+      "duration": 1567.82,
+      "durationLabel": "26:08",
+      "segments": 157,
+      "fileCount": 160,
+      "sizeMB": 118.64,
+      "createdAt": "2026-12-21T15:50:51Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
