@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:17:04Z",
-  "count": 176,
+  "generatedAt": "2026-12-21T18:19:15Z",
+  "count": 177,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3257,6 +3257,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x23 - Craig's Will.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x23%20-%20Craig%27s%20Will.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x24 - Madame Mystery.EN",
+      "folder": "Alfred Hitchcock Presents - 05x24 - Madame Mystery.EN",
+      "title": "Alfred Hitchcock Presents - 05x24 - Madame Mystery.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x24 - Madame Mystery.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x24%20-%20Madame%20Mystery.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x24 - Madame Mystery.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x24%20-%20Madame%20Mystery.EN/thumb.jpg",
+      "duration": 1584.5,
+      "durationLabel": "26:24",
+      "segments": 159,
+      "fileCount": 163,
+      "sizeMB": 328.61,
+      "createdAt": "2026-12-21T18:17:54Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x24 - Madame Mystery.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x24%20-%20Madame%20Mystery.EN/subs/default.vtt",
           "default": true
         }
       ]
