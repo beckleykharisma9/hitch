@@ -7,9 +7,28 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:35:17Z",
-  "count": 78,
+  "generatedAt": "2026-12-21T14:37:24Z",
+  "count": 79,
   "clips": [
+    {
+      "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
+      "folder": "03 x 01 Alfred Hitchcock Presents - The glass eye",
+      "title": "03 x 01 Alfred Hitchcock Presents - The glass eye",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "03 x 01 Alfred Hitchcock Presents - The glass eye/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2001%20Alfred%20Hitchcock%20Presents%20-%20The%20glass%20eye/index.m3u8",
+      "thumbnail": "03 x 01 Alfred Hitchcock Presents - The glass eye/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2001%20Alfred%20Hitchcock%20Presents%20-%20The%20glass%20eye/thumb.jpg",
+      "duration": 1544.13,
+      "durationLabel": "25:44",
+      "segments": 155,
+      "fileCount": 158,
+      "sizeMB": 99.67,
+      "createdAt": "2026-12-21T14:36:39Z"
+    },
     {
       "id": "AH_Presents_S1E01_Revenge",
       "folder": "AH_Presents_S1E01_Revenge",
