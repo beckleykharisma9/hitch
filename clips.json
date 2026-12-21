@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:37:36Z",
-  "count": 186,
+  "generatedAt": "2026-12-21T18:39:42Z",
+  "count": 187,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3547,6 +3547,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x33 - Party Line.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x33%20-%20Party%20Line.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x35 - The Schartz-Metterklume Method.EN",
+      "folder": "Alfred Hitchcock Presents - 05x35 - The Schartz-Metterklume Method.EN",
+      "title": "Alfred Hitchcock Presents - 05x35 - The Schartz-Metterklume Method.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x35 - The Schartz-Metterklume Method.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x35%20-%20The%20Schartz-Metterklume%20Method.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x35 - The Schartz-Metterklume Method.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x35%20-%20The%20Schartz-Metterklume%20Method.EN/thumb.jpg",
+      "duration": 1545.75,
+      "durationLabel": "25:46",
+      "segments": 155,
+      "fileCount": 159,
+      "sizeMB": 328.47,
+      "createdAt": "2026-12-21T18:38:11Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x35 - The Schartz-Metterklume Method.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x35%20-%20The%20Schartz-Metterklume%20Method.EN/subs/default.vtt",
           "default": true
         }
       ]
