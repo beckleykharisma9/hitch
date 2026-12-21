@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T16:18:35Z",
-  "count": 124,
+  "generatedAt": "2026-12-21T16:21:01Z",
+  "count": 125,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -2822,6 +2822,35 @@
           "label": "Default",
           "src": "S04E07 Man With A Problem/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E07%20Man%20With%20A%20Problem/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "S04E08 Safety For The Witness",
+      "folder": "S04E08 Safety For The Witness",
+      "title": "S04E08 Safety For The Witness",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-4",
+      "branch": "main",
+      "src": "S04E08 Safety For The Witness/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E08%20Safety%20For%20The%20Witness/index.m3u8",
+      "thumbnail": "S04E08 Safety For The Witness/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E08%20Safety%20For%20The%20Witness/thumb.jpg",
+      "duration": 1558.77,
+      "durationLabel": "25:59",
+      "segments": 156,
+      "fileCount": 160,
+      "sizeMB": 124.6,
+      "createdAt": "2026-12-21T16:20:13Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "S04E08 Safety For The Witness/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-4/main/S04E08%20Safety%20For%20The%20Witness/subs/default.vtt",
           "default": true
         }
       ]
