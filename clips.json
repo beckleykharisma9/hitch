@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:43:42Z",
-  "count": 82,
+  "generatedAt": "2026-12-21T14:45:48Z",
+  "count": 83,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -85,6 +85,25 @@
       "fileCount": 161,
       "sizeMB": 121.0,
       "createdAt": "2026-12-21T14:42:56Z"
+    },
+    {
+      "id": "03 x 05 Alfred Hitchcock Presents - Silent witness",
+      "folder": "03 x 05 Alfred Hitchcock Presents - Silent witness",
+      "title": "03 x 05 Alfred Hitchcock Presents - Silent witness",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-3",
+      "branch": "main",
+      "src": "03 x 05 Alfred Hitchcock Presents - Silent witness/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2005%20Alfred%20Hitchcock%20Presents%20-%20Silent%20witness/index.m3u8",
+      "thumbnail": "03 x 05 Alfred Hitchcock Presents - Silent witness/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-3/main/03%20x%2005%20Alfred%20Hitchcock%20Presents%20-%20Silent%20witness/thumb.jpg",
+      "duration": 1538.12,
+      "durationLabel": "25:38",
+      "segments": 154,
+      "fileCount": 157,
+      "sizeMB": 101.84,
+      "createdAt": "2026-12-21T14:45:01Z"
     },
     {
       "id": "AH_Presents_S1E01_Revenge",
