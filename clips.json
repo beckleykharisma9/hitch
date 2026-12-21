@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T14:01:02Z",
-  "count": 62,
+  "generatedAt": "2026-12-21T14:03:19Z",
+  "count": 63,
   "clips": [
     {
       "id": "AH_Presents_S1E01_Revenge",
@@ -1577,6 +1577,25 @@
       "fileCount": 165,
       "sizeMB": 97.31,
       "createdAt": "2026-12-21T14:00:18Z"
+    },
+    {
+      "id": "AH_Presents_S2E26_I killed the count (part3)",
+      "folder": "AH_Presents_S2E26_I killed the count (part3)",
+      "title": "AH_Presents_S2E26_I killed the count (part3)",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-2",
+      "branch": "main",
+      "src": "AH_Presents_S2E26_I killed the count (part3)/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E26_I%20killed%20the%20count%20%28part3%29/index.m3u8",
+      "thumbnail": "AH_Presents_S2E26_I killed the count (part3)/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S2E26_I%20killed%20the%20count%20%28part3%29/thumb.jpg",
+      "duration": 1636.22,
+      "durationLabel": "27:16",
+      "segments": 164,
+      "fileCount": 167,
+      "sizeMB": 97.65,
+      "createdAt": "2026-12-21T14:02:35Z"
     }
   ],
   "sortOrder": "asc"
