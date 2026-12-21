@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-21T18:27:35Z",
-  "count": 181,
+  "generatedAt": "2026-12-21T18:29:38Z",
+  "count": 182,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -3402,6 +3402,35 @@
           "label": "Default",
           "src": "Alfred Hitchcock Presents - 05x28 - Forty Detectives Later.EN/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x28%20-%20Forty%20Detectives%20Later.EN/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Alfred Hitchcock Presents - 05x29 - The Hero.EN",
+      "folder": "Alfred Hitchcock Presents - 05x29 - The Hero.EN",
+      "title": "Alfred Hitchcock Presents - 05x29 - The Hero.EN",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-6",
+      "branch": "main",
+      "src": "Alfred Hitchcock Presents - 05x29 - The Hero.EN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x29%20-%20The%20Hero.EN/index.m3u8",
+      "thumbnail": "Alfred Hitchcock Presents - 05x29 - The Hero.EN/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x29%20-%20The%20Hero.EN/thumb.jpg",
+      "duration": 1538.75,
+      "durationLabel": "25:39",
+      "segments": 154,
+      "fileCount": 158,
+      "sizeMB": 328.38,
+      "createdAt": "2026-12-21T18:28:09Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred Hitchcock Presents - 05x29 - The Hero.EN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-6/main/Alfred%20Hitchcock%20Presents%20-%2005x29%20-%20The%20Hero.EN/subs/default.vtt",
           "default": true
         }
       ]
