@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-22T06:12:31Z",
-  "count": 266,
+  "generatedAt": "2026-12-22T06:15:50Z",
+  "count": 267,
   "clips": [
     {
       "id": "03 x 01 Alfred Hitchcock Presents - The glass eye",
@@ -1443,6 +1443,35 @@
           "label": "Default",
           "src": "AH_Presents_S1E24_The_perfect_murder/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E24_The_perfect_murder/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "AH_Presents_S1E25_There_was_an_old_woman",
+      "folder": "AH_Presents_S1E25_There_was_an_old_woman",
+      "title": "S01E25 - There Was an Old Woman",
+      "description": "",
+      "tags": [],
+      "repo": "beckleykharisma9/hitch-data-11",
+      "branch": "main",
+      "src": "AH_Presents_S1E25_There_was_an_old_woman/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-11/main/AH_Presents_S1E25_There_was_an_old_woman/index.m3u8",
+      "thumbnail": "AH_Presents_S1E25_There_was_an_old_woman/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-11/main/AH_Presents_S1E25_There_was_an_old_woman/thumb.jpg",
+      "duration": 1567.73,
+      "durationLabel": "26:08",
+      "segments": 157,
+      "fileCount": 161,
+      "sizeMB": 142.16,
+      "createdAt": "2026-12-22T06:14:14Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "AH_Presents_S1E25_There_was_an_old_woman/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-11/main/AH_Presents_S1E25_There_was_an_old_woman/subs/default.vtt",
           "default": true
         }
       ]
