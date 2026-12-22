@@ -1912,6 +1912,7 @@
       }
 
       const sortOrderRaw = String(data.sortOrder || (data.repo && data.repo.sortOrder) || "desc").toLowerCase();
+      const keepOrder = sortOrderRaw === "manual" || sortOrderRaw === "catalog" || sortOrderRaw === "none";
       const sortAsc = sortOrderRaw === "asc" || sortOrderRaw === "oldest";
 
       const mainClips = Array.isArray(data.clips) ? data.clips : [];
@@ -1920,16 +1921,19 @@
       const merged = [
         ...mainClips,
         ...previewClips.filter((p) => p && p.id && !existingIds.has(p.id)),
-      ].sort((a, b) => {
-        const aSample = a.id === "sample-clip" ? 1 : 0;
-        const bSample = b.id === "sample-clip" ? 1 : 0;
-        if (aSample !== bSample) return aSample - bSample;
-        const aTime = String(a.createdAt || "");
-        const bTime = String(b.createdAt || "");
-        const cmp = sortAsc ? aTime.localeCompare(bTime) : bTime.localeCompare(aTime);
-        if (cmp !== 0) return cmp;
-        return String(a.id || "").localeCompare(String(b.id || ""));
-      });
+      ];
+      if (!keepOrder) {
+        merged.sort((a, b) => {
+          const aSample = a.id === "sample-clip" ? 1 : 0;
+          const bSample = b.id === "sample-clip" ? 1 : 0;
+          if (aSample !== bSample) return aSample - bSample;
+          const aTime = String(a.createdAt || "");
+          const bTime = String(b.createdAt || "");
+          const cmp = sortAsc ? aTime.localeCompare(bTime) : bTime.localeCompare(aTime);
+          if (cmp !== 0) return cmp;
+          return String(a.id || "").localeCompare(String(b.id || ""));
+        });
+      }
 
       allClips = merged;
       filteredClips = [...allClips];
