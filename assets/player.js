@@ -32,10 +32,23 @@
   const videoEl = document.getElementById("videoPlayer");
   const subtitleOverlayEl = document.getElementById("subtitleOverlay");
   const subtitleOverlayTopEl = document.getElementById("subtitleOverlayTop");
-  const fsToggleBtn = document.getElementById("fsToggleBtn");
-  const fsAudioCycleBtn = document.getElementById("fsAudioCycleBtn");
-  const fsSubCycleBtn = document.getElementById("fsSubCycleBtn");
-  const fullscreenBtn = document.getElementById("fullscreenBtn");
+  const videoGestureLayer = document.getElementById("videoGestureLayer");
+  const centerPlayBtn = document.getElementById("centerPlayBtn");
+  const playerControlsEl = document.getElementById("playerControls");
+  const seekBarEl = document.getElementById("seekBar");
+  const seekBufferedEl = document.getElementById("seekBuffered");
+  const seekProgressEl = document.getElementById("seekProgress");
+  const seekThumbEl = document.getElementById("seekThumb");
+  const seekTooltipEl = document.getElementById("seekTooltip");
+  const playPauseBtn = document.getElementById("playPauseBtn");
+  const muteBtn = document.getElementById("muteBtn");
+  const volumeSlider = document.getElementById("volumeSlider");
+  const timeDisplayEl = document.getElementById("timeDisplay");
+  const ctrlCcBtn = document.getElementById("ctrlCcBtn");
+  const settingsMenuWrapEl = document.getElementById("settingsMenuWrap");
+  const ctrlSettingsBtn = document.getElementById("ctrlSettingsBtn");
+  const settingsMenuEl = document.getElementById("settingsMenu");
+  const ctrlFsBtn = document.getElementById("ctrlFsBtn");
   const statusEl = document.getElementById("playerStatus");
   const clipCountBadge = document.getElementById("clipCountBadge");
   const clipTitleEl = document.getElementById("clipTitle");
@@ -49,10 +62,7 @@
   const prevBtn = document.getElementById("prevBtn");
   const nextBtn = document.getElementById("nextBtn");
   const autoNextToggle = document.getElementById("autoNextToggle");
-  const audioSelect = document.getElementById("audioSelect");
-  const subtitleSelect = document.getElementById("subtitleSelect");
-  const subtitleSizeSelect = document.getElementById("subtitleSizeSelect");
-  const qualitySelect = document.getElementById("qualitySelect");
+  // Pilihan Audio, Subtitle, Ukuran Teks, dan Kualitas berada di menu Settings (⚙️) dalam player
   const copyLinkBtn = document.getElementById("copyLinkBtn");
 
   const isFileProtocol = window.location.protocol === "file:";
@@ -82,9 +92,17 @@
   let syncingSubtitleTracks = false;
   let suppressTrackChangeUntil = 0;
   let fsIdleTimer = null;
+  let controlsIdleTimer = null;
+  let isSeekingDrag = false;
+  let clickPlayTimer = null;
+  let activeQualityLevels = [];
+  let activeQualityLevel = -1; // -1 = Auto
+  let activeSubSize = "md";
+  let settingsView = "main"; // "main" | "audio" | "sub" | "size" | "quality"
   let lastRenderedCueSig = "";
   let subRafId = null;
   let subRepaintToggle = false;
+  let orientationLockedByPlayer = false;
 
   const SUB_PREF_KEY = "filem_sub_pref";
   const SUB_SIZE_KEY = "filem_sub_size";
@@ -431,17 +449,11 @@
   function clearAudioTracks() {
     activeAudioList = [];
     activeAudioIdx = -1;
-    if (audioSelect) {
-      audioSelect.innerHTML = "";
-      audioSelect.classList.add("hidden");
-    }
     if (metaAudioEl) {
       metaAudioEl.classList.add("hidden");
       metaAudioEl.textContent = "";
     }
-    if (fsAudioCycleBtn) {
-      fsAudioCycleBtn.classList.add("hidden");
-    }
+    updateSettingsVisibility();
   }
 
   function destroyHls() {
@@ -451,8 +463,9 @@
       hlsInstance = null;
     }
     clearAudioTracks();
-    qualitySelect.classList.add("hidden");
-    qualitySelect.innerHTML = "";
+    activeQualityLevels = [];
+    activeQualityLevel = -1;
+    updateSettingsVisibility();
   }
 
   function parseVttTime(ts) {
@@ -553,9 +566,65 @@
     clearSubtitleOverlayContent({ detachLayer: true });
   }
 
+  function getFullscreenElement() {
+    return document.fullscreenElement || document.webkitFullscreenElement || null;
+  }
+
   function isNativeVideoFullscreen() {
-    const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
-    return fsEl === videoEl;
+    return getFullscreenElement() === videoEl || Boolean(videoEl.webkitDisplayingFullscreen);
+  }
+
+  function isAnyFullscreenActive() {
+    return Boolean(getFullscreenElement()) || Boolean(videoEl.webkitDisplayingFullscreen);
+  }
+
+  function isLikelyMobileDevice() {
+    const coarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+    const ua = navigator.userAgent || "";
+    return Boolean(coarse || /Android|iPhone|iPad|iPod|Mobile/i.test(ua));
+  }
+
+  function getPreferredVideoOrientation() {
+    const w = videoEl.videoWidth || 0;
+    const h = videoEl.videoHeight || 0;
+    if (w > 0 && h > 0) {
+      return h > w ? "portrait" : "landscape";
+    }
+    return "landscape";
+  }
+
+  async function lockOrientationForVideo() {
+    if (!isLikelyMobileDevice()) return;
+    if (getFullscreenElement() !== playerShellEl) return;
+    const orient = window.screen && window.screen.orientation;
+    if (!orient || typeof orient.lock !== "function") return;
+    const target = getPreferredVideoOrientation();
+    try {
+      await orient.lock(target);
+      orientationLockedByPlayer = true;
+    } catch {
+      if (target === "landscape") {
+        try {
+          await orient.lock("landscape-primary");
+          orientationLockedByPlayer = true;
+        } catch {
+          // Abaikan bila browser/OS tidak mengizinkan lock orientasi
+        }
+      }
+    }
+  }
+
+  function unlockOrientationIfNeeded() {
+    if (!orientationLockedByPlayer) return;
+    orientationLockedByPlayer = false;
+    const orient = window.screen && window.screen.orientation;
+    if (orient && typeof orient.unlock === "function") {
+      try {
+        orient.unlock();
+      } catch {
+        // Ignore
+      }
+    }
   }
 
   const RTL_LANGS = new Set(["ar", "ara", "he", "heb", "iw", "fa", "fas", "per", "ur", "urd", "ps", "sd", "yi"]);
@@ -711,70 +780,385 @@
     }
   }
 
-  function updateFsFloatingLabels() {
-    const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
-    const isFs = Boolean(fsEl);
-    if (fsToggleBtn) {
-      fsToggleBtn.textContent = isFs ? "✕ Keluar Fullscreen" : "⛶ Fullscreen";
+  const SUB_SIZE_LABELS = {
+    sm: "Kecil",
+    md: "Sedang",
+    lg: "Besar",
+  };
+
+  function hasAnySettingsOption() {
+    return (
+      activeAudioList.length > 1 ||
+      activeSubtitleList.length > 0 ||
+      activeQualityLevels.length > 1
+    );
+  }
+
+  function updateSettingsVisibility() {
+    if (settingsMenuWrapEl) {
+      const showGear = hasAnySettingsOption();
+      settingsMenuWrapEl.classList.toggle("hidden", !showGear);
+      if (!showGear) closeControlMenus();
     }
-    if (fullscreenBtn) {
-      fullscreenBtn.textContent = isFs ? "✕ Keluar" : "⛶ Fullscreen";
-    }
-    if (fsAudioCycleBtn) {
-      if (activeAudioList.length <= 1) {
-        fsAudioCycleBtn.classList.add("hidden");
-      } else {
-        const cur = activeAudioList[activeAudioIdx] || activeAudioList[0];
-        fsAudioCycleBtn.textContent = `Audio: ${cur ? cur.label : "Default"}`;
-        fsAudioCycleBtn.classList.remove("hidden");
-      }
-    }
-    if (fsSubCycleBtn) {
-      if (!activeSubtitleList.length) {
-        fsSubCycleBtn.classList.add("hidden");
-      } else {
-        const label =
-          desiredSubIdx >= 0 && activeSubtitleList[desiredSubIdx]
-            ? activeSubtitleList[desiredSubIdx].label
-            : "Off";
-        fsSubCycleBtn.textContent = `CC: ${label}`;
-        fsSubCycleBtn.classList.remove("hidden");
-      }
+    if (ctrlCcBtn) {
+      ctrlCcBtn.classList.toggle("hidden", activeSubtitleList.length === 0);
     }
   }
 
+  function closeControlMenus() {
+    settingsView = "main";
+    if (settingsMenuEl) settingsMenuEl.classList.add("hidden");
+    if (ctrlSettingsBtn) ctrlSettingsBtn.setAttribute("aria-expanded", "false");
+  }
+
+  function isAnyControlMenuOpen() {
+    return Boolean(settingsMenuEl && !settingsMenuEl.classList.contains("hidden"));
+  }
+
+  function makeMenuHeader(title) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "ctrl-menu-header";
+    btn.textContent = `‹  ${title}`;
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      settingsView = "main";
+      renderSettingsMenu();
+    });
+    return btn;
+  }
+
+  function makeMainRow(label, value, nextView) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "ctrl-menu-item";
+    btn.setAttribute("role", "menuitem");
+
+    const lSpan = document.createElement("span");
+    lSpan.className = "ctrl-menu-item-label";
+    lSpan.textContent = label;
+
+    const vSpan = document.createElement("span");
+    vSpan.className = "ctrl-menu-item-value";
+    vSpan.textContent = `${value} ›`;
+
+    btn.appendChild(lSpan);
+    btn.appendChild(vSpan);
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      settingsView = nextView;
+      renderSettingsMenu();
+    });
+    return btn;
+  }
+
+  function makeChoiceRow(label, isActive, onPick) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "ctrl-menu-item" + (isActive ? " active" : "");
+    btn.setAttribute("role", "menuitemradio");
+    btn.setAttribute("aria-checked", isActive ? "true" : "false");
+
+    const lSpan = document.createElement("span");
+    lSpan.className = "ctrl-menu-item-label";
+    lSpan.textContent = label;
+    btn.appendChild(lSpan);
+
+    if (isActive) {
+      const check = document.createElement("span");
+      check.textContent = "✓";
+      btn.appendChild(check);
+    }
+
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      onPick();
+      closeControlMenus();
+      bumpFullscreenActivity();
+    });
+    return btn;
+  }
+
+  function renderSettingsMenu() {
+    if (!settingsMenuEl) return;
+    settingsMenuEl.innerHTML = "";
+
+    if (!hasAnySettingsOption()) {
+      updateSettingsVisibility();
+      return;
+    }
+
+    if (settingsView === "audio" && activeAudioList.length > 1) {
+      settingsMenuEl.appendChild(makeMenuHeader("Audio"));
+      activeAudioList.forEach((tr) => {
+        settingsMenuEl.appendChild(
+          makeChoiceRow(tr.label, tr.idx === activeAudioIdx, () => {
+            showStatus(`Audio: ${tr.label}`);
+            setActiveAudioTrack(tr.idx, { savePref: true });
+          })
+        );
+      });
+      return;
+    }
+
+    if (settingsView === "sub" && activeSubtitleList.length > 0) {
+      settingsMenuEl.appendChild(makeMenuHeader("Subtitle"));
+      settingsMenuEl.appendChild(
+        makeChoiceRow("Off", desiredSubIdx < 0, () => {
+          setActiveSubtitleIndex(-1, { savePref: true });
+        })
+      );
+      activeSubtitleList.forEach((sub, idx) => {
+        settingsMenuEl.appendChild(
+          makeChoiceRow(sub.label || sub.id || `Sub ${idx + 1}`, idx === desiredSubIdx, () => {
+            setActiveSubtitleIndex(idx, { savePref: true });
+          })
+        );
+      });
+      return;
+    }
+
+    if (settingsView === "size" && activeSubtitleList.length > 0) {
+      settingsMenuEl.appendChild(makeMenuHeader("Ukuran Teks"));
+      ["sm", "md", "lg"].forEach((sz) => {
+        settingsMenuEl.appendChild(
+          makeChoiceRow(SUB_SIZE_LABELS[sz], activeSubSize === sz, () => {
+            applySubtitleSize(sz);
+          })
+        );
+      });
+      return;
+    }
+
+    if (settingsView === "quality" && activeQualityLevels.length > 1) {
+      settingsMenuEl.appendChild(makeMenuHeader("Kualitas"));
+      settingsMenuEl.appendChild(
+        makeChoiceRow("Auto", activeQualityLevel === -1, () => {
+          activeQualityLevel = -1;
+          if (hlsInstance) hlsInstance.currentLevel = -1;
+          updateFsFloatingLabels();
+        })
+      );
+      activeQualityLevels.forEach((lvl, idx) => {
+        const label = lvl.height ? `${lvl.height}p` : `Level ${idx + 1}`;
+        settingsMenuEl.appendChild(
+          makeChoiceRow(label, activeQualityLevel === idx, () => {
+            activeQualityLevel = idx;
+            if (hlsInstance) hlsInstance.currentLevel = idx;
+            updateFsFloatingLabels();
+          })
+        );
+      });
+      return;
+    }
+
+    settingsView = "main";
+    if (activeAudioList.length > 1) {
+      const curAudio = activeAudioList[activeAudioIdx] || activeAudioList[0];
+      settingsMenuEl.appendChild(makeMainRow("Audio", curAudio ? curAudio.label : "Default", "audio"));
+    }
+    if (activeSubtitleList.length > 0) {
+      const curSub =
+        desiredSubIdx >= 0 && activeSubtitleList[desiredSubIdx]
+          ? activeSubtitleList[desiredSubIdx].label
+          : "Off";
+      settingsMenuEl.appendChild(makeMainRow("Subtitle", curSub, "sub"));
+      settingsMenuEl.appendChild(makeMainRow("Ukuran Teks", SUB_SIZE_LABELS[activeSubSize] || "Sedang", "size"));
+    }
+    if (activeQualityLevels.length > 1) {
+      const curLvl =
+        activeQualityLevel >= 0 && activeQualityLevels[activeQualityLevel]
+          ? (activeQualityLevels[activeQualityLevel].height
+              ? `${activeQualityLevels[activeQualityLevel].height}p`
+              : `Level ${activeQualityLevel + 1}`)
+          : "Auto";
+      settingsMenuEl.appendChild(makeMainRow("Kualitas", curLvl, "quality"));
+    }
+  }
+
+  function updatePlayPauseUI() {
+    const paused = videoEl.paused || videoEl.ended;
+    if (playPauseBtn) {
+      playPauseBtn.querySelector(".icon-play")?.classList.toggle("hidden", !paused);
+      playPauseBtn.querySelector(".icon-pause")?.classList.toggle("hidden", paused);
+      playPauseBtn.setAttribute("aria-label", paused ? "Putar" : "Jeda");
+    }
+    if (centerPlayBtn) {
+      const hasMedia = Boolean(videoEl.getAttribute("src") || hlsInstance);
+      centerPlayBtn.classList.toggle("hidden", !paused || !hasMedia);
+    }
+  }
+
+  function updateVolumeUI() {
+    const isMuted = videoEl.muted || videoEl.volume === 0;
+    if (muteBtn) {
+      muteBtn.querySelector(".icon-vol-on")?.classList.toggle("hidden", isMuted);
+      muteBtn.querySelector(".icon-vol-off")?.classList.toggle("hidden", !isMuted);
+      muteBtn.setAttribute("aria-label", isMuted ? "Aktifkan suara" : "Bisukan");
+    }
+    if (volumeSlider) {
+      volumeSlider.value = isMuted ? "0" : String(videoEl.volume);
+    }
+  }
+
+  function updateProgressUI(previewPct = null) {
+    const dur = Number.isFinite(videoEl.duration) && videoEl.duration > 0 ? videoEl.duration : 0;
+    const cur = previewPct !== null && dur > 0 ? previewPct * dur : (videoEl.currentTime || 0);
+    const pct = dur > 0 ? Math.max(0, Math.min(100, (cur / dur) * 100)) : 0;
+
+    if (seekProgressEl) seekProgressEl.style.width = `${pct}%`;
+    if (seekThumbEl) seekThumbEl.style.left = `${pct}%`;
+    if (seekBarEl) seekBarEl.setAttribute("aria-valuenow", String(Math.round(pct)));
+    if (timeDisplayEl) {
+      timeDisplayEl.textContent = `${formatTimestamp(cur)} / ${formatTimestamp(dur)}`;
+    }
+
+    if (seekBufferedEl && dur > 0) {
+      const buf = videoEl.buffered;
+      let bufEnd = 0;
+      for (let i = 0; i < buf.length; i++) {
+        if (buf.start(i) <= (videoEl.currentTime || 0) + 1 && buf.end(i) >= bufEnd) {
+          bufEnd = buf.end(i);
+        }
+      }
+      if (!bufEnd && buf.length > 0) {
+        bufEnd = buf.end(buf.length - 1);
+      }
+      seekBufferedEl.style.width = `${Math.max(0, Math.min(100, (bufEnd / dur) * 100))}%`;
+    } else if (seekBufferedEl) {
+      seekBufferedEl.style.width = "0%";
+    }
+  }
+
+  function updateFsFloatingLabels() {
+    const isFs = isAnyFullscreenActive();
+    if (ctrlFsBtn) {
+      ctrlFsBtn.querySelector(".icon-fs-enter")?.classList.toggle("hidden", isFs);
+      ctrlFsBtn.querySelector(".icon-fs-exit")?.classList.toggle("hidden", !isFs);
+      ctrlFsBtn.setAttribute("aria-label", isFs ? "Keluar layar penuh" : "Layar penuh");
+      ctrlFsBtn.title = isFs ? "Keluar Layar Penuh (F)" : "Layar Penuh (F)";
+    }
+    if (ctrlCcBtn) {
+      const activeSub = desiredSubIdx >= 0 ? activeSubtitleList[desiredSubIdx] : null;
+      ctrlCcBtn.classList.toggle("active", Boolean(activeSub));
+      ctrlCcBtn.setAttribute("aria-pressed", activeSub ? "true" : "false");
+      ctrlCcBtn.title = activeSub ? `Subtitle: ${activeSub.label} (klik untuk matikan)` : "Subtitle: Off (klik untuk nyalakan)";
+    }
+    updateSettingsVisibility();
+    if (isAnyControlMenuOpen()) {
+      renderSettingsMenu();
+    }
+    updatePlayPauseUI();
+    updateVolumeUI();
+    updateProgressUI();
+  }
+
+  function togglePlayPause() {
+    if (videoEl.paused || videoEl.ended) {
+      videoEl.play().catch(() => {});
+    } else {
+      videoEl.pause();
+    }
+    bumpFullscreenActivity();
+  }
+
+  function toggleSubtitleQuick() {
+    if (!activeSubtitleList.length) return;
+    if (desiredSubIdx >= 0) {
+      setActiveSubtitleIndex(-1, { savePref: true });
+    } else {
+      const nextIdx = lastActiveSubIdx >= 0 && lastActiveSubIdx < activeSubtitleList.length ? lastActiveSubIdx : 0;
+      setActiveSubtitleIndex(nextIdx, { savePref: true });
+    }
+    bumpFullscreenActivity();
+  }
+
   function togglePlayerFullscreen() {
-    const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+    if (videoEl.webkitDisplayingFullscreen && typeof videoEl.webkitExitFullscreen === "function") {
+      try {
+        videoEl.webkitExitFullscreen();
+      } catch {
+        // Ignore
+      }
+      return;
+    }
+    const fsEl = getFullscreenElement();
     if (fsEl) {
+      unlockOrientationIfNeeded();
       (document.exitFullscreen || document.webkitExitFullscreen)?.call(document)?.catch?.(() => {});
       return;
     }
+
+    // Fullscreen pada #playerShell agar HTML subtitle overlay 100% stabil
+    // + auto-lock orientasi layar mengikuti aspek rasio video di HP!
     const target = playerShellEl || videoEl;
     const req = target.requestFullscreen || target.webkitRequestFullscreen;
     if (req) {
       try {
-        const p = req.call(target);
-        if (p && typeof p.catch === "function") p.catch(() => {});
+        const res = req.call(target);
+        if (res && typeof res.then === "function") {
+          res.then(() => {
+            lockOrientationForVideo();
+          }).catch(() => {
+            if (typeof videoEl.webkitEnterFullscreen === "function") {
+              try {
+                videoEl.webkitEnterFullscreen();
+              } catch {
+                // Ignore
+              }
+            }
+          });
+        } else {
+          setTimeout(lockOrientationForVideo, 80);
+        }
+        return;
+      } catch {
+        // Fallback di bawah
+      }
+    }
+
+    // Fallback khusus iOS Safari (tidak mendukung requestFullscreen pada <div>)
+    if (typeof videoEl.webkitEnterFullscreen === "function") {
+      try {
+        videoEl.webkitEnterFullscreen();
       } catch {
         // Ignore
       }
     }
   }
 
+  function showControlsNow() {
+    if (!playerShellEl) return;
+    playerShellEl.classList.remove("controls-hidden");
+    playerShellEl.classList.remove("fs-idle");
+  }
+
+  function hideControlsNow() {
+    if (!playerShellEl || videoEl.paused || videoEl.ended || isSeekingDrag || isAnyControlMenuOpen()) {
+      return;
+    }
+    closeControlMenus();
+    playerShellEl.classList.add("controls-hidden");
+    if (getFullscreenElement() === playerShellEl) {
+      playerShellEl.classList.add("fs-idle");
+    }
+  }
+
   function bumpFullscreenActivity() {
     if (!playerShellEl) return;
-    playerShellEl.classList.remove("fs-idle");
+    showControlsNow();
     if (fsIdleTimer) {
       clearTimeout(fsIdleTimer);
       fsIdleTimer = null;
     }
-    const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
-    if (fsEl === playerShellEl && !videoEl.paused) {
-      fsIdleTimer = setTimeout(() => {
-        if ((document.fullscreenElement || document.webkitFullscreenElement) === playerShellEl && !videoEl.paused) {
-          playerShellEl.classList.add("fs-idle");
-        }
-      }, 2500);
+    if (controlsIdleTimer) {
+      clearTimeout(controlsIdleTimer);
+      controlsIdleTimer = null;
+    }
+    if (!videoEl.paused && !videoEl.ended && !isSeekingDrag && !isAnyControlMenuOpen()) {
+      controlsIdleTimer = setTimeout(() => {
+        hideControlsNow();
+      }, 2600);
     }
   }
 
@@ -795,13 +1179,7 @@
     const oldTracks = videoEl.querySelectorAll("track");
     oldTracks.forEach((tr) => tr.remove());
 
-    if (subtitleSelect) {
-      subtitleSelect.innerHTML = "";
-      subtitleSelect.classList.add("hidden");
-    }
-    if (subtitleSizeSelect) {
-      subtitleSizeSelect.classList.add("hidden");
-    }
+    // Subtitle & ukuran teks otomatis tampil lewat tombol CC dan menu Settings (⚙️)
     if (metaSubtitlesEl) {
       metaSubtitlesEl.classList.add("hidden");
       metaSubtitlesEl.textContent = "";
@@ -811,19 +1189,20 @@
 
   function applySubtitleSize(size) {
     const valid = size === "sm" || size === "lg" ? size : "md";
+    activeSubSize = valid;
     if (playerShellEl) {
       playerShellEl.classList.remove("sub-size-sm", "sub-size-md", "sub-size-lg");
       playerShellEl.classList.add(`sub-size-${valid}`);
     }
     videoEl.classList.remove("sub-size-sm", "sub-size-md", "sub-size-lg");
     videoEl.classList.add(`sub-size-${valid}`);
-    if (subtitleSizeSelect) {
-      subtitleSizeSelect.value = valid;
-    }
     try {
       localStorage.setItem(SUB_SIZE_KEY, valid);
     } catch {
       // Ignore
+    }
+    if (isAnyControlMenuOpen()) {
+      renderSettingsMenu();
     }
   }
 
@@ -841,9 +1220,7 @@
     } finally {
       syncingSubtitleTracks = false;
     }
-    if (subtitleSelect) {
-      subtitleSelect.value = String(desiredSubIdx);
-    }
+
     if (desiredSubIdx >= 0 && desiredSubIdx < activeSubtitleList.length) {
       lastActiveSubIdx = desiredSubIdx;
       if (savePref) {
@@ -959,13 +1336,7 @@
     desiredSubIdx = initialIdx;
     lastActiveSubIdx = initialIdx >= 0 ? initialIdx : 0;
 
-    if (subtitleSelect) {
-      subtitleSelect.innerHTML = "";
-      const offOpt = document.createElement("option");
-      offOpt.value = "-1";
-      offOpt.textContent = "CC: Off";
-      subtitleSelect.appendChild(offOpt);
-    }
+
 
     loaded.forEach(({ sub, blobUrl }, idx) => {
       const trackEl = document.createElement("track");
@@ -990,16 +1361,7 @@
         });
       }
 
-      if (subtitleSelect) {
-        const opt = document.createElement("option");
-        opt.value = String(idx);
-        opt.textContent = `CC: ${trackEl.label}`;
-        subtitleSelect.appendChild(opt);
-      }
     });
-
-    if (subtitleSelect) subtitleSelect.classList.remove("hidden");
-    if (subtitleSizeSelect) subtitleSizeSelect.classList.remove("hidden");
     if (metaSubtitlesEl) {
       metaSubtitlesEl.textContent = `Subtitle: ${loaded.length} bahasa`;
       metaSubtitlesEl.classList.remove("hidden");
@@ -1030,6 +1392,8 @@
       // Ignore
     }
     showStatus("");
+    updatePlayPauseUI();
+    updateProgressUI();
   }
 
   async function urlExists(url) {
@@ -1164,9 +1528,7 @@
       }
     }
 
-    if (audioSelect) {
-      audioSelect.value = String(targetIdx);
-    }
+
     if (savePref && chosen) {
       try {
         localStorage.setItem(AUDIO_PREF_KEY, chosen.lang || chosen.label);
@@ -1190,16 +1552,7 @@
       default: Boolean(t.default),
     }));
 
-    if (audioSelect) {
-      audioSelect.innerHTML = "";
-      activeAudioList.forEach((tr) => {
-        const opt = document.createElement("option");
-        opt.value = String(tr.idx);
-        opt.textContent = `Audio: ${tr.label}`;
-        audioSelect.appendChild(opt);
-      });
-      audioSelect.classList.remove("hidden");
-    }
+
 
     if (metaAudioEl) {
       metaAudioEl.textContent = `Audio: ${activeAudioList.length} bahasa`;
@@ -1236,24 +1589,14 @@
 
   function populateQualitySelect(levels) {
     if (!hlsInstance || !Array.isArray(levels) || levels.length <= 1) {
-      qualitySelect.classList.add("hidden");
+      activeQualityLevels = [];
+      activeQualityLevel = -1;
+      updateSettingsVisibility();
       return;
     }
-    qualitySelect.innerHTML = "";
-    const autoOpt = document.createElement("option");
-    autoOpt.value = "-1";
-    autoOpt.textContent = "Kualitas: Auto";
-    qualitySelect.appendChild(autoOpt);
-
-    levels.forEach((lvl, idx) => {
-      const opt = document.createElement("option");
-      opt.value = String(idx);
-      opt.textContent = lvl.height ? `${lvl.height}p` : `Level ${idx + 1}`;
-      qualitySelect.appendChild(opt);
-    });
-
-    qualitySelect.value = "-1";
-    qualitySelect.classList.remove("hidden");
+    activeQualityLevels = [...levels];
+    activeQualityLevel = -1;
+    updateFsFloatingLabels();
   }
 
   async function loadClip(clip, { autoplay = false, syncUrl = true, pushHistory = false } = {}) {
@@ -1357,7 +1700,7 @@
       hlsInstance.on(window.Hls.Events.AUDIO_TRACK_SWITCHED, (_event, data) => {
         if (data && typeof data.id === "number" && data.id >= 0 && data.id < activeAudioList.length) {
           activeAudioIdx = data.id;
-          if (audioSelect) audioSelect.value = String(data.id);
+
           updateFsFloatingLabels();
           showStatus("");
         }
@@ -1607,15 +1950,34 @@
 
   videoEl.addEventListener("seeked", () => {
     showStatus("");
+    updateProgressUI();
     renderActiveSubtitleCues();
   });
 
   videoEl.addEventListener("loadedmetadata", () => {
     enforceDesiredSubtitle();
+    updateProgressUI();
+    updatePlayPauseUI();
+    if (getFullscreenElement() === playerShellEl) {
+      lockOrientationForVideo();
+    }
+  });
+
+  videoEl.addEventListener("durationchange", () => {
+    updateProgressUI();
+  });
+
+  videoEl.addEventListener("progress", () => {
+    updateProgressUI();
+  });
+
+  videoEl.addEventListener("volumechange", () => {
+    updateVolumeUI();
   });
 
   videoEl.addEventListener("playing", () => {
     showStatus("");
+    updatePlayPauseUI();
     enforceDesiredSubtitle();
     ensureSubtitleRaf();
     bumpFullscreenActivity();
@@ -1623,28 +1985,72 @@
 
   videoEl.addEventListener("pause", () => {
     stopSubtitleRaf();
+    updatePlayPauseUI();
     renderActiveSubtitleCues();
     bumpFullscreenActivity();
   });
 
   videoEl.addEventListener("timeupdate", () => {
+    if (!isSeekingDrag) {
+      updateProgressUI();
+    }
     if (desiredSubIdx >= 0 && !isNativeVideoFullscreen()) {
       renderActiveSubtitleCues();
     }
   });
 
-  videoEl.addEventListener(
-    "dblclick",
-    (e) => {
+  // Gestur area video:
+  // - Mouse: klik tunggal Play/Pause, double-click Fullscreen
+  // - Sentuh (HP): tap sekali toggle tampil/sembunyi kontrol bar
+  if (videoGestureLayer) {
+    let lastPointerType = "mouse";
+    videoGestureLayer.addEventListener("pointerdown", (e) => {
+      lastPointerType = e.pointerType || "mouse";
+    });
+    videoGestureLayer.addEventListener("click", (e) => {
       e.preventDefault();
-      e.stopImmediatePropagation();
+      if (isAnyControlMenuOpen()) {
+        closeControlMenus();
+        bumpFullscreenActivity();
+        return;
+      }
+      if (lastPointerType === "touch") {
+        if (playerShellEl && playerShellEl.classList.contains("controls-hidden")) {
+          bumpFullscreenActivity();
+        } else {
+          hideControlsNow();
+        }
+        return;
+      }
+      if (clickPlayTimer) {
+        clearTimeout(clickPlayTimer);
+        clickPlayTimer = null;
+        return;
+      }
+      clickPlayTimer = setTimeout(() => {
+        clickPlayTimer = null;
+        togglePlayPause();
+      }, 190);
+    });
+    videoGestureLayer.addEventListener("dblclick", (e) => {
+      e.preventDefault();
+      if (clickPlayTimer) {
+        clearTimeout(clickPlayTimer);
+        clickPlayTimer = null;
+      }
       togglePlayerFullscreen();
-    },
-    true
-  );
+    });
+  }
 
   function handleFullscreenChange() {
     suppressTrackChangeUntil = performance.now() + 500;
+    const isFs = isAnyFullscreenActive();
+    if (!isFs) {
+      unlockOrientationIfNeeded();
+    } else if (getFullscreenElement() === playerShellEl) {
+      lockOrientationForVideo();
+    }
+    closeControlMenus();
     if (playerShellEl) {
       playerShellEl.classList.remove("fs-idle");
     }
@@ -1655,46 +2061,172 @@
 
   document.addEventListener("fullscreenchange", handleFullscreenChange);
   document.addEventListener("webkitfullscreenchange", handleFullscreenChange);
+  videoEl.addEventListener("webkitbeginfullscreen", handleFullscreenChange);
+  videoEl.addEventListener("webkitendfullscreen", handleFullscreenChange);
 
   if (playerShellEl) {
     playerShellEl.addEventListener("mousemove", bumpFullscreenActivity);
-    playerShellEl.addEventListener("mousedown", bumpFullscreenActivity);
-    playerShellEl.addEventListener("touchstart", bumpFullscreenActivity, { passive: true });
+    playerShellEl.addEventListener("mouseleave", () => {
+      if (!videoEl.paused && !isSeekingDrag && !isAnyControlMenuOpen()) {
+        hideControlsNow();
+      }
+    });
+    playerShellEl.addEventListener("touchstart", () => {
+      showControlsNow();
+      if (!videoEl.paused && !isSeekingDrag && !isAnyControlMenuOpen()) {
+        if (controlsIdleTimer) clearTimeout(controlsIdleTimer);
+        controlsIdleTimer = setTimeout(hideControlsNow, 3200);
+      }
+    }, { passive: true });
   }
 
-  if (fsToggleBtn) {
-    fsToggleBtn.addEventListener("click", (e) => {
+  if (centerPlayBtn) {
+    centerPlayBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      togglePlayPause();
+    });
+  }
+
+  if (playPauseBtn) {
+    playPauseBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      togglePlayPause();
+    });
+  }
+
+  if (muteBtn) {
+    muteBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (videoEl.muted || videoEl.volume === 0) {
+        videoEl.muted = false;
+        if (videoEl.volume === 0) videoEl.volume = 0.8;
+      } else {
+        videoEl.muted = true;
+      }
+      updateVolumeUI();
+      bumpFullscreenActivity();
+    });
+  }
+
+  if (volumeSlider) {
+    volumeSlider.addEventListener("input", (e) => {
+      e.stopPropagation();
+      const v = Math.max(0, Math.min(1, Number(volumeSlider.value)));
+      videoEl.volume = v;
+      videoEl.muted = v === 0;
+      updateVolumeUI();
+      bumpFullscreenActivity();
+    });
+  }
+
+  if (ctrlCcBtn) {
+    ctrlCcBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleSubtitleQuick();
+    });
+  }
+
+  if (ctrlSettingsBtn && settingsMenuEl) {
+    ctrlSettingsBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const willOpen = settingsMenuEl.classList.contains("hidden");
+      closeControlMenus();
+      if (willOpen) {
+        settingsView = "main";
+        renderSettingsMenu();
+        settingsMenuEl.classList.remove("hidden");
+        ctrlSettingsBtn.setAttribute("aria-expanded", "true");
+        showControlsNow();
+      } else {
+        bumpFullscreenActivity();
+      }
+    });
+  }
+
+  if (ctrlFsBtn) {
+    ctrlFsBtn.addEventListener("click", (e) => {
       e.stopPropagation();
       togglePlayerFullscreen();
     });
   }
 
-  if (fullscreenBtn) {
-    fullscreenBtn.addEventListener("click", () => {
-      togglePlayerFullscreen();
-    });
-  }
+  document.addEventListener("click", (e) => {
+    if (!isAnyControlMenuOpen()) return;
+    if (settingsMenuWrapEl && settingsMenuWrapEl.contains(e.target)) return;
+    closeControlMenus();
+    bumpFullscreenActivity();
+  });
 
-  if (fsAudioCycleBtn) {
-    fsAudioCycleBtn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      if (activeAudioList.length <= 1) return;
-      const nextIdx = (activeAudioIdx + 1) % activeAudioList.length;
-      showStatus(`Audio: ${activeAudioList[nextIdx].label}`);
-      setActiveAudioTrack(nextIdx, { savePref: true });
-      bumpFullscreenActivity();
-    });
-  }
+  if (seekBarEl) {
+    const getSeekPct = (clientX) => {
+      const rect = seekBarEl.getBoundingClientRect();
+      if (!rect.width) return 0;
+      return Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+    };
 
-  if (fsSubCycleBtn) {
-    fsSubCycleBtn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      if (!activeSubtitleList.length) return;
-      // Siklus: bahasa 0 -> bahasa 1 -> ... -> Off (-1) -> bahasa 0
-      const nextIdx = desiredSubIdx + 1 >= activeSubtitleList.length ? -1 : desiredSubIdx + 1;
-      setActiveSubtitleIndex(nextIdx, { savePref: true });
-      bumpFullscreenActivity();
+    const showTooltipAt = (pct) => {
+      if (!seekTooltipEl) return;
+      const dur = Number.isFinite(videoEl.duration) && videoEl.duration > 0 ? videoEl.duration : 0;
+      if (!dur) {
+        seekTooltipEl.classList.add("hidden");
+        return;
+      }
+      seekTooltipEl.textContent = formatTimestamp(pct * dur);
+      seekTooltipEl.style.left = `${Math.max(4, Math.min(96, pct * 100))}%`;
+      seekTooltipEl.classList.remove("hidden");
+    };
+
+    seekBarEl.addEventListener("pointermove", (e) => {
+      const pct = getSeekPct(e.clientX);
+      showTooltipAt(pct);
+      if (isSeekingDrag) {
+        updateProgressUI(pct);
+      }
     });
+
+    seekBarEl.addEventListener("pointerleave", () => {
+      if (!isSeekingDrag && seekTooltipEl) {
+        seekTooltipEl.classList.add("hidden");
+      }
+    });
+
+    seekBarEl.addEventListener("pointerdown", (e) => {
+      e.stopPropagation();
+      isSeekingDrag = true;
+      seekBarEl.classList.add("dragging");
+      try {
+        seekBarEl.setPointerCapture(e.pointerId);
+      } catch {
+        // Ignore
+      }
+      const pct = getSeekPct(e.clientX);
+      showTooltipAt(pct);
+      updateProgressUI(pct);
+      showControlsNow();
+    });
+
+    const finishSeek = (e) => {
+      if (!isSeekingDrag) return;
+      isSeekingDrag = false;
+      seekBarEl.classList.remove("dragging");
+      try {
+        seekBarEl.releasePointerCapture(e.pointerId);
+      } catch {
+        // Ignore
+      }
+      const pct = getSeekPct(e.clientX);
+      const dur = Number.isFinite(videoEl.duration) && videoEl.duration > 0 ? videoEl.duration : 0;
+      if (dur > 0) {
+        videoEl.currentTime = pct * dur;
+      }
+      if (seekTooltipEl) {
+        seekTooltipEl.classList.add("hidden");
+      }
+      bumpFullscreenActivity();
+    };
+
+    seekBarEl.addEventListener("pointerup", finishSeek);
+    seekBarEl.addEventListener("pointercancel", finishSeek);
   }
 
   videoEl.addEventListener("waiting", () => {
@@ -1723,37 +2255,9 @@
   prevBtn.addEventListener("click", () => stepClip(-1));
   nextBtn.addEventListener("click", () => stepClip(1));
 
-  qualitySelect.addEventListener("change", () => {
-    if (hlsInstance) {
-      hlsInstance.currentLevel = Number(qualitySelect.value);
-    }
-  });
-
-  if (audioSelect) {
-    audioSelect.addEventListener("change", () => {
-      const nextIdx = Number(audioSelect.value);
-      if (activeAudioList[nextIdx]) {
-        showStatus(`Audio: ${activeAudioList[nextIdx].label}`);
-      }
-      setActiveAudioTrack(nextIdx, { savePref: true });
-    });
-  }
-
-  if (subtitleSelect) {
-    subtitleSelect.addEventListener("change", () => {
-      setActiveSubtitleIndex(Number(subtitleSelect.value), { savePref: true });
-    });
-  }
-
-  if (subtitleSizeSelect) {
-    subtitleSizeSelect.addEventListener("change", () => {
-      applySubtitleSize(subtitleSizeSelect.value);
-    });
-  }
-
   if (videoEl.textTracks && typeof videoEl.textTracks.addEventListener === "function") {
     videoEl.textTracks.addEventListener("change", () => {
-      if (syncingSubtitleTracks || performance.now() < suppressTrackChangeUntil || !subtitleSelect) {
+      if (syncingSubtitleTracks || performance.now() < suppressTrackChangeUntil) {
         return;
       }
       let showingIdx = -1;
@@ -1764,10 +2268,10 @@
         }
       }
       desiredSubIdx = showingIdx;
-      subtitleSelect.value = String(showingIdx);
       if (showingIdx >= 0) {
         lastActiveSubIdx = showingIdx;
       }
+      updateFsFloatingLabels();
     });
   }
 
@@ -1816,7 +2320,24 @@
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
     if (!isPlayerOpen()) return;
 
-    if (e.key === "n" || e.key === "N") {
+    if (e.key === "Escape" && isAnyControlMenuOpen()) {
+      closeControlMenus();
+      bumpFullscreenActivity();
+      return;
+    }
+    if (e.key === " " || e.key === "k" || e.key === "K") {
+      e.preventDefault();
+      togglePlayPause();
+    } else if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      videoEl.currentTime = Math.max(0, (videoEl.currentTime || 0) - 5);
+      bumpFullscreenActivity();
+    } else if (e.key === "ArrowRight") {
+      e.preventDefault();
+      const dur = Number.isFinite(videoEl.duration) ? videoEl.duration : Infinity;
+      videoEl.currentTime = Math.min(dur, (videoEl.currentTime || 0) + 5);
+      bumpFullscreenActivity();
+    } else if (e.key === "n" || e.key === "N") {
       stepClip(1);
     } else if (e.key === "p" || e.key === "P") {
       stepClip(-1);
@@ -1827,17 +2348,7 @@
         setActiveAudioTrack(nextIdx, { savePref: true });
       }
     } else if (e.key === "c" || e.key === "C") {
-      if (activeSubtitleList.length > 0 && subtitleSelect) {
-        const cur = Number(subtitleSelect.value);
-        if (cur >= 0) {
-          setActiveSubtitleIndex(-1, { savePref: true });
-        } else {
-          setActiveSubtitleIndex(
-            lastActiveSubIdx < activeSubtitleList.length ? lastActiveSubIdx : 0,
-            { savePref: true }
-          );
-        }
-      }
+      toggleSubtitleQuick();
     } else if (e.key === "m" || e.key === "M") {
       videoEl.muted = !videoEl.muted;
     } else if (e.key === "f" || e.key === "F") {
@@ -1902,6 +2413,7 @@
         }
       })();
       applySubtitleSize(savedSize);
+      updateFsFloatingLabels();
 
       const data = await fetchManifest();
       if (data.repo && data.repo.rawUrl) {
@@ -1965,3 +2477,4 @@
 
   init();
 })();
+

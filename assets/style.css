@@ -313,6 +313,8 @@ kbd {
   overflow: hidden;
   border: 1px solid var(--border);
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .player-shell:fullscreen,
@@ -333,6 +335,7 @@ kbd {
 .player-shell video {
   width: 100%;
   height: 100%;
+  object-fit: contain;
   display: block;
   background: #000;
   /* opacity 0.999 mencegah Chromium/Windows DWM mempromosikan <video> ke hardware MPO plane
@@ -340,20 +343,52 @@ kbd {
   opacity: 0.999;
 }
 
-/* Sembunyikan tombol fullscreen bawaan <video> di Chromium agar fullscreen masuk via .player-shell
-   sehingga overlay HTML subtitle 100% stabil dan tidak hilang saat kontrol video menghilang! */
-.player-shell video::-webkit-media-controls-fullscreen-button {
-  display: none !important;
+.video-gesture-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  cursor: pointer;
 }
 
-/* Custom HTML Subtitle Overlay (kebal bug Chromium DirectComposition MPO saat fullscreen bersih!)
-   Layer selalu tetap ter-composite (translateZ + 0.004 alpha anchor) saat subtitle aktif
-   agar Chromium tidak melakukan MPO promote/demote yang menelan cue pendek 1-1.5 detik! */
+.player-shell.fs-idle .video-gesture-layer {
+  cursor: none;
+}
+
+/* Ikon Play tengah minimalis saat video paused */
+.center-play-btn {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 12;
+  width: 62px;
+  height: 62px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(11, 14, 20, 0.72);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  padding-left: 4px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.center-play-btn:hover {
+  transform: translate(-50%, -50%) scale(1.06);
+  background: rgba(14, 165, 233, 0.88);
+  border-color: rgba(56, 189, 248, 0.95);
+  color: #06101c;
+}
+
+/* Custom HTML Subtitle Overlay (kebal bug Chromium DirectComposition MPO saat fullscreen bersih!) */
 .subtitle-overlay {
   position: absolute;
   left: 5%;
   right: 5%;
-  bottom: 64px;
+  bottom: 70px;
   min-height: 2px;
   z-index: 20;
   display: flex;
@@ -364,6 +399,12 @@ kbd {
   pointer-events: none;
   user-select: none;
   transform: translate3d(0, 0, 0);
+  transition: bottom 0.18s ease;
+}
+
+.player-shell.controls-hidden .subtitle-overlay,
+.player-shell.fs-idle .subtitle-overlay {
+  bottom: 20px;
 }
 
 .subtitle-overlay-top {
@@ -373,18 +414,19 @@ kbd {
 
 .player-shell:fullscreen .subtitle-overlay,
 .player-shell:-webkit-full-screen .subtitle-overlay {
-  /* Selalu berada di atas area gambar video & di atas kontrol bar (tidak turun ke letterbox hitam) */
-  bottom: 11%;
+  bottom: calc(84px + env(safe-area-inset-bottom, 0px));
 }
 
+.player-shell.controls-hidden:fullscreen .subtitle-overlay,
+.player-shell.controls-hidden:-webkit-full-screen .subtitle-overlay,
 .player-shell.fs-idle:fullscreen .subtitle-overlay,
 .player-shell.fs-idle:-webkit-full-screen .subtitle-overlay {
-  bottom: 11%;
+  bottom: calc(6% + env(safe-area-inset-bottom, 0px));
 }
 
 .player-shell:fullscreen .subtitle-overlay-top,
 .player-shell:-webkit-full-screen .subtitle-overlay-top {
-  top: 6%;
+  top: calc(6% + env(safe-area-inset-top, 0px));
   bottom: auto;
 }
 
@@ -427,68 +469,330 @@ kbd {
 .player-shell:fullscreen .subtitle-cue-box,
 .player-shell:-webkit-full-screen .subtitle-cue-box {
   padding: 7px 18px;
-  font-size: clamp(20px, 2.25vw, 38px);
+  font-size: clamp(17px, 2.25vw, 38px);
 }
 
 .player-shell.sub-size-sm:fullscreen .subtitle-cue-box,
 .player-shell.sub-size-sm:-webkit-full-screen .subtitle-cue-box {
-  font-size: clamp(16px, 1.7vw, 28px);
+  font-size: clamp(14px, 1.7vw, 28px);
 }
 
 .player-shell.sub-size-md:fullscreen .subtitle-cue-box,
 .player-shell.sub-size-md:-webkit-full-screen .subtitle-cue-box {
-  font-size: clamp(20px, 2.25vw, 38px);
+  font-size: clamp(17px, 2.25vw, 38px);
 }
 
 .player-shell.sub-size-lg:fullscreen .subtitle-cue-box,
 .player-shell.sub-size-lg:-webkit-full-screen .subtitle-cue-box {
-  font-size: clamp(26px, 2.95vw, 50px);
+  font-size: clamp(22px, 2.95vw, 50px);
 }
 
-/* Tombol melayang Fullscreen & CC di pojok kanan atas player */
-.fs-floating-bar {
+/* Custom Bottom Control Bar (minimalis, tanpa tombol melayang di kanan atas!) */
+.player-controls {
   position: absolute;
-  top: 12px;
-  right: 12px;
-  z-index: 15;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 25;
+  padding: 28px 14px 10px;
+  background: linear-gradient(to top, rgba(6, 9, 15, 0.92) 0%, rgba(6, 9, 15, 0.58) 55%, rgba(6, 9, 15, 0) 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  opacity: 1;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.player-shell:fullscreen .player-controls,
+.player-shell:-webkit-full-screen .player-controls {
+  padding: 36px calc(18px + env(safe-area-inset-right, 0px)) calc(14px + env(safe-area-inset-bottom, 0px)) calc(18px + env(safe-area-inset-left, 0px));
+}
+
+.player-shell.controls-hidden .player-controls,
+.player-shell.fs-idle .player-controls {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(6px);
+}
+
+.seek-bar {
+  position: relative;
+  width: 100%;
+  height: 18px;
   display: flex;
   align-items: center;
-  gap: 8px;
-  opacity: 0;
-  transition: opacity 0.2s ease;
+  cursor: pointer;
+  touch-action: none;
+  outline: none;
 }
 
-.player-shell:hover .fs-floating-bar,
-.player-shell:focus-within .fs-floating-bar {
-  opacity: 1;
+.seek-track {
+  position: relative;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.24);
+  overflow: hidden;
+  transition: height 0.12s ease;
 }
 
-.player-shell.fs-idle .fs-floating-bar {
-  opacity: 0 !important;
+.seek-bar:hover .seek-track,
+.seek-bar.dragging .seek-track,
+.seek-bar:focus-visible .seek-track {
+  height: 6px;
+}
+
+.seek-buffered {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0%;
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+}
+
+.seek-progress {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0%;
+  background: var(--accent);
+  border-radius: 999px;
+}
+
+.seek-thumb {
+  position: absolute;
+  top: 50%;
+  left: 0%;
+  width: 13px;
+  height: 13px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 0.12s ease;
   pointer-events: none;
 }
 
-.fs-pill-btn {
-  appearance: none;
-  border: 1px solid rgba(148, 163, 184, 0.35);
-  background: rgba(11, 14, 20, 0.78);
-  color: #f8fafc;
-  padding: 6px 11px;
-  border-radius: 999px;
-  font-size: 0.78rem;
-  font-weight: 600;
-  cursor: pointer;
-  backdrop-filter: blur(8px);
-  transition: background 0.15s ease, border-color 0.15s ease;
+.seek-bar:hover .seek-thumb,
+.seek-bar.dragging .seek-thumb,
+.seek-bar:focus-visible .seek-thumb {
+  transform: translate(-50%, -50%) scale(1);
 }
 
-.fs-pill-btn:hover {
-  background: rgba(14, 165, 233, 0.85);
-  border-color: rgba(56, 189, 248, 0.9);
+.seek-tooltip {
+  position: absolute;
+  bottom: 22px;
+  left: 0;
+  transform: translateX(-50%);
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(11, 14, 20, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  color: #f8fafc;
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.controls-left,
+.controls-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.ctrl-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #f8fafc;
+  height: 36px;
+  min-width: 36px;
+  padding: 0 6px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.ctrl-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+.ctrl-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.ctrl-cc-btn {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 0 7px;
+  height: 26px;
+  min-width: 34px;
+  border-radius: 5px;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  color: rgba(255, 255, 255, 0.85);
+  background: transparent;
+  transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+}
+
+.ctrl-cc-btn.active {
+  border-color: var(--accent);
+  color: #06101c;
+  background: var(--accent);
+}
+
+.ctrl-cc-btn:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+
+.ctrl-cc-btn.active:hover {
+  border-color: var(--accent);
+  background: var(--accent-strong);
   color: #06101c;
 }
 
-/* Fallback CSS native ::cue bila diputar di Firefox/Safari native video fullscreen */
+.volume-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.volume-slider {
+  width: 68px;
+  height: 4px;
+  accent-color: var(--accent);
+  cursor: pointer;
+  margin-right: 4px;
+}
+
+.time-display {
+  color: rgba(248, 250, 252, 0.92);
+  font-size: 0.8rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  margin-left: 2px;
+}
+
+/* Popover menu Pengaturan (⚙️) bergaya YouTube/Netflix */
+.ctrl-menu-wrap {
+  position: relative;
+}
+
+.ctrl-menu {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 12px);
+  min-width: 220px;
+  max-width: min(290px, 82vw);
+  max-height: min(300px, 56vh);
+  overflow-y: auto;
+  padding: 6px;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(11, 14, 20, 0.96);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.65);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 30;
+}
+
+.ctrl-menu-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px 8px;
+  margin-bottom: 2px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+  color: #f8fafc;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 7px;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  background: transparent;
+  width: 100%;
+  text-align: left;
+}
+
+.ctrl-menu-header:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.ctrl-menu-item {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #e2e8f0;
+  font-size: 0.83rem;
+  font-weight: 500;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+
+.ctrl-menu-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.ctrl-menu-item.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.ctrl-menu-item-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ctrl-menu-item-value {
+  color: var(--muted);
+  font-size: 0.78rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 125px;
+  flex-shrink: 0;
+}
+
+.ctrl-menu-item.active .ctrl-menu-item-value {
+  color: var(--accent);
+}
+
+/* Fallback CSS native ::cue bila diputar di iOS Safari native video fullscreen */
 video::cue {
   background-color: rgba(6, 10, 18, 0.78);
   color: #ffffff;
@@ -516,6 +820,7 @@ video::cue {
   position: absolute;
   top: 14px;
   left: 14px;
+  z-index: 18;
   padding: 7px 12px;
   border-radius: 999px;
   background: rgba(11, 14, 20, 0.82);
@@ -848,5 +1153,28 @@ video::cue {
 
   .topbar {
     padding: 12px 14px;
+  }
+}
+
+@media (max-width: 640px) {
+  .volume-slider {
+    display: none;
+  }
+
+  .time-display {
+    font-size: 0.74rem;
+  }
+
+  .player-controls {
+    padding: 22px 10px 8px;
+  }
+
+  .center-play-btn {
+    width: 54px;
+    height: 54px;
+  }
+
+  .subtitle-overlay {
+    bottom: 62px;
   }
 }
