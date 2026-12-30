@@ -7,7 +7,7 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-30T23:47:13Z",
+  "generatedAt": "2026-12-30T23:47:48Z",
   "count": 268,
   "clips": [
     {
@@ -5854,10 +5854,10 @@
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-18/main/S07E01_The_Hatbox/index.m3u8",
       "thumbnail": "Alfred.Hitchcock.Presents.S07E01.DVDRip.x264-BATEMAN/thumb.jpg",
       "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E01.DVDRip.x264-BATEMAN/thumb.jpg",
-      "duration": 1469.16,
-      "durationLabel": "24:29",
-      "segments": 161,
-      "fileCount": 165,
+      "duration": 1527.69,
+      "durationLabel": "25:28",
+      "segments": 255,
+      "fileCount": 257,
       "sizeMB": 285.18,
       "createdAt": "2026-12-21T20:59:21Z",
       "subtitles": [
@@ -5877,25 +5877,25 @@
       "title": "S07E02 - Bang! You're Dead",
       "description": "",
       "tags": [],
-      "repo": "beckleykharisma9/hitch-data-18",
+      "repo": "beckleykharisma9/hitch-data-9",
       "branch": "main",
-      "src": "S07E02_Bang_Youre_Dead/index.m3u8",
-      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-18/main/S07E02_Bang_Youre_Dead/index.m3u8",
+      "src": "Alfred.Hitchcock.Presents.S07E02.DVDRip.x264-BATEMAN/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E02.DVDRip.x264-BATEMAN/index.m3u8",
       "thumbnail": "Alfred.Hitchcock.Presents.S07E02.DVDRip.x264-BATEMAN/thumb.jpg",
       "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E02.DVDRip.x264-BATEMAN/thumb.jpg",
-      "duration": 1521.48,
-      "durationLabel": "25:21",
-      "segments": 254,
-      "fileCount": 256,
-      "sizeMB": 281.83,
+      "duration": 1462.4,
+      "durationLabel": "24:22",
+      "segments": 161,
+      "fileCount": 165,
+      "sizeMB": 504.33,
       "createdAt": "2026-12-21T21:02:47Z",
       "subtitles": [
         {
-          "id": "en",
-          "lang": "en",
-          "label": "English",
-          "src": "S07E02_Bang_Youre_Dead/subs/en.vtt",
-          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-18/main/S07E02_Bang_Youre_Dead/subs/en.vtt",
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Alfred.Hitchcock.Presents.S07E02.DVDRip.x264-BATEMAN/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-9/main/Alfred.Hitchcock.Presents.S07E02.DVDRip.x264-BATEMAN/subs/default.vtt",
           "default": true
         }
       ]
