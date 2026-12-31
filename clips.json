@@ -7,7 +7,7 @@
     "rawUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch/main/",
     "githubUrl": "https://github.com/beckleykharisma9/hitch"
   },
-  "generatedAt": "2026-12-30T23:47:48Z",
+  "generatedAt": "2026-12-31T01:27:40Z",
   "count": 268,
   "clips": [
     {
@@ -20,8 +20,8 @@
       "branch": "main",
       "src": "S01E01_Revenge/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E01_Revenge/index.m3u8",
-      "thumbnail": "AH_Presents_S1E01_Revenge/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E01_Revenge/thumb.jpg",
+      "thumbnail": "S01E01_Revenge/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E01_Revenge/thumb.jpg",
       "duration": 1510.68,
       "durationLabel": "25:11",
       "segments": 252,
@@ -37,7 +37,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E01_Revenge/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E02_Premonition",
@@ -49,8 +50,8 @@
       "branch": "main",
       "src": "S01E02_Premonition/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E02_Premonition/index.m3u8",
-      "thumbnail": "AH_Presents_S1E02_Premonition/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E02_Premonition/thumb.jpg",
+      "thumbnail": "S01E02_Premonition/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E02_Premonition/thumb.jpg",
       "duration": 1501.8,
       "durationLabel": "25:02",
       "segments": 251,
@@ -66,7 +67,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E02_Premonition/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E03_Triggers_in_leash",
@@ -78,8 +80,8 @@
       "branch": "main",
       "src": "S01E03_Triggers_in_Leash/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E03_Triggers_in_Leash/index.m3u8",
-      "thumbnail": "AH_Presents_S1E03_Triggers_in_leash/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E03_Triggers_in_leash/thumb.jpg",
+      "thumbnail": "S01E03_Triggers_in_Leash/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E03_Triggers_in_Leash/thumb.jpg",
       "duration": 1499.56,
       "durationLabel": "25:00",
       "segments": 250,
@@ -95,7 +97,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E03_Triggers_in_Leash/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E04_Don_t_come_back_alive",
@@ -107,8 +110,8 @@
       "branch": "main",
       "src": "S01E04_Dont_Come_Back_Alive/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E04_Dont_Come_Back_Alive/index.m3u8",
-      "thumbnail": "AH_Presents_S1E04_Don_t_come_back_alive/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E04_Don_t_come_back_alive/thumb.jpg",
+      "thumbnail": "S01E04_Dont_Come_Back_Alive/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E04_Dont_Come_Back_Alive/thumb.jpg",
       "duration": 1564.53,
       "durationLabel": "26:05",
       "segments": 261,
@@ -124,7 +127,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E04_Dont_Come_Back_Alive/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E05_Into_thin_air",
@@ -136,8 +140,8 @@
       "branch": "main",
       "src": "S01E05_Into_Thin_Air/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E05_Into_Thin_Air/index.m3u8",
-      "thumbnail": "AH_Presents_S1E05_Into_thin_air/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E05_Into_thin_air/thumb.jpg",
+      "thumbnail": "S01E05_Into_Thin_Air/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E05_Into_Thin_Air/thumb.jpg",
       "duration": 1525.29,
       "durationLabel": "25:25",
       "segments": 255,
@@ -153,7 +157,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E05_Into_Thin_Air/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E06_Salvage",
@@ -165,8 +170,8 @@
       "branch": "main",
       "src": "S01E06_Salvage/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E06_Salvage/index.m3u8",
-      "thumbnail": "AH_Presents_S1E06_Salvage/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E06_Salvage/thumb.jpg",
+      "thumbnail": "S01E06_Salvage/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E06_Salvage/thumb.jpg",
       "duration": 1536.23,
       "durationLabel": "25:36",
       "segments": 256,
@@ -182,7 +187,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E06_Salvage/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E07_Breakdown",
@@ -194,8 +200,8 @@
       "branch": "main",
       "src": "S01E07_Breakdown/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E07_Breakdown/index.m3u8",
-      "thumbnail": "AH_Presents_S1E07_Breakdown/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E07_Breakdown/thumb.jpg",
+      "thumbnail": "S01E07_Breakdown/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E07_Breakdown/thumb.jpg",
       "duration": 1423.4,
       "durationLabel": "23:43",
       "segments": 238,
@@ -211,7 +217,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-12/main/S01E07_Breakdown/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E08_Our_cook_s_a_treasure",
@@ -223,8 +230,8 @@
       "branch": "main",
       "src": "S01E08_Our_Cooks_A_Treasure/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E08_Our_Cooks_A_Treasure/index.m3u8",
-      "thumbnail": "AH_Presents_S1E08_Our_cook_s_a_treasure/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E08_Our_cook_s_a_treasure/thumb.jpg",
+      "thumbnail": "S01E08_Our_Cooks_A_Treasure/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E08_Our_Cooks_A_Treasure/thumb.jpg",
       "duration": 1542.31,
       "durationLabel": "25:42",
       "segments": 257,
@@ -240,7 +247,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E08_Our_Cooks_A_Treasure/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E09_The_long_shot",
@@ -252,8 +260,8 @@
       "branch": "main",
       "src": "S01E09_The_Long_Shot/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E09_The_Long_Shot/index.m3u8",
-      "thumbnail": "AH_Presents_S1E09_The_long_shot/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E09_The_long_shot/thumb.jpg",
+      "thumbnail": "S01E09_The_Long_Shot/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E09_The_Long_Shot/thumb.jpg",
       "duration": 1559.32,
       "durationLabel": "25:59",
       "segments": 260,
@@ -269,7 +277,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E09_The_Long_Shot/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E10_The_case_of_Mr._Pelham",
@@ -281,8 +290,8 @@
       "branch": "main",
       "src": "S01E10_The_Case_of_Mr_Pelham/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E10_The_Case_of_Mr_Pelham/index.m3u8",
-      "thumbnail": "AH_Presents_S1E10_The_case_of_Mr._Pelham/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E10_The_case_of_Mr._Pelham/thumb.jpg",
+      "thumbnail": "S01E10_The_Case_of_Mr_Pelham/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E10_The_Case_of_Mr_Pelham/thumb.jpg",
       "duration": 1528.09,
       "durationLabel": "25:28",
       "segments": 255,
@@ -298,7 +307,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E10_The_Case_of_Mr_Pelham/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E11_Guilty_witness",
@@ -310,8 +320,8 @@
       "branch": "main",
       "src": "S01E11_Guilty_Witness/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E11_Guilty_Witness/index.m3u8",
-      "thumbnail": "AH_Presents_S1E11_Guilty_witness/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E11_Guilty_witness/thumb.jpg",
+      "thumbnail": "S01E11_Guilty_Witness/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E11_Guilty_Witness/thumb.jpg",
       "duration": 1556.65,
       "durationLabel": "25:57",
       "segments": 260,
@@ -327,7 +337,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E11_Guilty_Witness/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid",
@@ -339,8 +350,8 @@
       "branch": "main",
       "src": "S01E12_Santa_Claus_and_the_10th_Avenue_Kid/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E12_Santa_Claus_and_the_10th_Avenue_Kid/index.m3u8",
-      "thumbnail": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid/thumb.jpg",
+      "thumbnail": "S01E12_Santa_Claus_and_the_10th_Avenue_Kid/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E12_Santa_Claus_and_the_10th_Avenue_Kid/thumb.jpg",
       "duration": 1544.18,
       "durationLabel": "25:44",
       "segments": 258,
@@ -356,7 +367,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E12_Santa_Claus_and_the_10th_Avenue_Kid/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E13_The_Cheney_vase",
@@ -368,8 +380,8 @@
       "branch": "main",
       "src": "S01E13_The_Cheney_Vase/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E13_The_Cheney_Vase/index.m3u8",
-      "thumbnail": "AH_Presents_S1E13_The_Cheney_vase/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E13_The_Cheney_vase/thumb.jpg",
+      "thumbnail": "S01E13_The_Cheney_Vase/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E13_The_Cheney_Vase/thumb.jpg",
       "duration": 1525.56,
       "durationLabel": "25:26",
       "segments": 255,
@@ -385,7 +397,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E13_The_Cheney_Vase/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E14_A_bullet_for_Baldwin",
@@ -397,8 +410,8 @@
       "branch": "main",
       "src": "S01E14_A_Bullet_For_Baldwin/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E14_A_Bullet_For_Baldwin/index.m3u8",
-      "thumbnail": "AH_Presents_S1E14_A_bullet_for_Baldwin/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E14_A_bullet_for_Baldwin/thumb.jpg",
+      "thumbnail": "S01E14_A_Bullet_For_Baldwin/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E14_A_Bullet_For_Baldwin/thumb.jpg",
       "duration": 1525.96,
       "durationLabel": "25:26",
       "segments": 255,
@@ -414,7 +427,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E14_A_Bullet_For_Baldwin/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E15_The_big_switch",
@@ -426,8 +440,8 @@
       "branch": "main",
       "src": "S01E15_The_Big_Switch/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E15_The_Big_Switch/index.m3u8",
-      "thumbnail": "AH_Presents_S1E15_The_big_switch/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E15_The_big_switch/thumb.jpg",
+      "thumbnail": "S01E15_The_Big_Switch/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E15_The_Big_Switch/thumb.jpg",
       "duration": 1555.05,
       "durationLabel": "25:55",
       "segments": 260,
@@ -443,7 +457,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E15_The_Big_Switch/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E16_You_got_to_have_luck",
@@ -455,8 +470,8 @@
       "branch": "main",
       "src": "S01E16_You_Got_to_Have_Luck/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E16_You_Got_to_Have_Luck/index.m3u8",
-      "thumbnail": "AH_Presents_S1E16_You_got_to_have_luck/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E16_You_got_to_have_luck/thumb.jpg",
+      "thumbnail": "S01E16_You_Got_to_Have_Luck/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E16_You_Got_to_Have_Luck/thumb.jpg",
       "duration": 1538.9,
       "durationLabel": "25:39",
       "segments": 257,
@@ -472,7 +487,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E16_You_Got_to_Have_Luck/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E17_The_older_sister",
@@ -484,8 +500,8 @@
       "branch": "main",
       "src": "S01E17_The_Older_Sister/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E17_The_Older_Sister/index.m3u8",
-      "thumbnail": "AH_Presents_S1E17_The_older_sister/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E17_The_older_sister/thumb.jpg",
+      "thumbnail": "S01E17_The_Older_Sister/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E17_The_Older_Sister/thumb.jpg",
       "duration": 1545.54,
       "durationLabel": "25:46",
       "segments": 258,
@@ -501,7 +517,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E17_The_Older_Sister/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E18_Shopping_for_death",
@@ -513,8 +530,8 @@
       "branch": "main",
       "src": "S01E18_Shopping_for_Death/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E18_Shopping_for_Death/index.m3u8",
-      "thumbnail": "AH_Presents_S1E18_Shopping_for_death/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E18_Shopping_for_death/thumb.jpg",
+      "thumbnail": "S01E18_Shopping_for_Death/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E18_Shopping_for_Death/thumb.jpg",
       "duration": 1531.5,
       "durationLabel": "25:31",
       "segments": 256,
@@ -530,7 +547,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E18_Shopping_for_Death/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E19_The_derelicts",
@@ -542,8 +560,8 @@
       "branch": "main",
       "src": "S01E19_The_Derelicts/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E19_The_Derelicts/index.m3u8",
-      "thumbnail": "AH_Presents_S1E19_The_derelicts/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E19_The_derelicts/thumb.jpg",
+      "thumbnail": "S01E19_The_Derelicts/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E19_The_Derelicts/thumb.jpg",
       "duration": 1503.54,
       "durationLabel": "25:04",
       "segments": 251,
@@ -559,7 +577,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E19_The_Derelicts/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E20_And_so_died_Riabouchinska",
@@ -571,8 +590,8 @@
       "branch": "main",
       "src": "S01E20_And_So_Died_Riabouchinska/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E20_And_So_Died_Riabouchinska/index.m3u8",
-      "thumbnail": "AH_Presents_S1E20_And_so_died_Riabouchinska/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E20_And_so_died_Riabouchinska/thumb.jpg",
+      "thumbnail": "S01E20_And_So_Died_Riabouchinska/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E20_And_So_Died_Riabouchinska/thumb.jpg",
       "duration": 1523.49,
       "durationLabel": "25:23",
       "segments": 254,
@@ -588,7 +607,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-13/main/S01E20_And_So_Died_Riabouchinska/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E21_Safe_conduct",
@@ -600,8 +620,8 @@
       "branch": "main",
       "src": "S01E21_Safe_Conduct/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E21_Safe_Conduct/index.m3u8",
-      "thumbnail": "AH_Presents_S1E21_Safe_conduct/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E21_Safe_conduct/thumb.jpg",
+      "thumbnail": "S01E21_Safe_Conduct/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E21_Safe_Conduct/thumb.jpg",
       "duration": 1511.74,
       "durationLabel": "25:12",
       "segments": 252,
@@ -617,7 +637,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E21_Safe_Conduct/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E22_Place_of_shadows",
@@ -629,8 +650,8 @@
       "branch": "main",
       "src": "S01E22_Place_of_Shadows/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E22_Place_of_Shadows/index.m3u8",
-      "thumbnail": "AH_Presents_S1E22_Place_of_shadows/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E22_Place_of_shadows/thumb.jpg",
+      "thumbnail": "S01E22_Place_of_Shadows/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E22_Place_of_Shadows/thumb.jpg",
       "duration": 1544.58,
       "durationLabel": "25:45",
       "segments": 258,
@@ -646,7 +667,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E22_Place_of_Shadows/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E23_Back_for_Christmas",
@@ -658,8 +680,8 @@
       "branch": "main",
       "src": "S01E23_Back_for_Christmas/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E23_Back_for_Christmas/index.m3u8",
-      "thumbnail": "AH_Presents_S1E23_Back_for_Christmas/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E23_Back_for_Christmas/thumb.jpg",
+      "thumbnail": "S01E23_Back_for_Christmas/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E23_Back_for_Christmas/thumb.jpg",
       "duration": 1506.07,
       "durationLabel": "25:06",
       "segments": 251,
@@ -675,7 +697,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E23_Back_for_Christmas/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E24_The_perfect_murder",
@@ -687,8 +710,8 @@
       "branch": "main",
       "src": "S01E24_The_Perfect_Murder/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E24_The_Perfect_Murder/index.m3u8",
-      "thumbnail": "AH_Presents_S1E24_The_perfect_murder/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E24_The_perfect_murder/thumb.jpg",
+      "thumbnail": "S01E24_The_Perfect_Murder/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E24_The_Perfect_Murder/thumb.jpg",
       "duration": 1538.1,
       "durationLabel": "25:38",
       "segments": 257,
@@ -704,7 +727,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E24_The_Perfect_Murder/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E25_There_was_an_old_woman",
@@ -716,8 +740,8 @@
       "branch": "main",
       "src": "S01E25_There_Was_An_Old_Woman/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E25_There_Was_An_Old_Woman/index.m3u8",
-      "thumbnail": "AH_Presents_S1E25_There_was_an_old_woman/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-11/main/AH_Presents_S1E25_There_was_an_old_woman/thumb.jpg",
+      "thumbnail": "S01E25_There_Was_An_Old_Woman/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E25_There_Was_An_Old_Woman/thumb.jpg",
       "duration": 1563.86,
       "durationLabel": "26:04",
       "segments": 261,
@@ -733,7 +757,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E25_There_Was_An_Old_Woman/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E26_Whodunit",
@@ -745,8 +770,8 @@
       "branch": "main",
       "src": "S01E26_Whodunit/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E26_Whodunit/index.m3u8",
-      "thumbnail": "AH_Presents_S1E26_Whodunit/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E26_Whodunit/thumb.jpg",
+      "thumbnail": "S01E26_Whodunit/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E26_Whodunit/thumb.jpg",
       "duration": 1534.63,
       "durationLabel": "25:35",
       "segments": 256,
@@ -762,7 +787,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E26_Whodunit/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E27_Help_wanted",
@@ -774,8 +800,8 @@
       "branch": "main",
       "src": "S01E27_Help_Wanted/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E27_Help_Wanted/index.m3u8",
-      "thumbnail": "AH_Presents_S1E27_Help_wanted/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E27_Help_wanted/thumb.jpg",
+      "thumbnail": "S01E27_Help_Wanted/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E27_Help_Wanted/thumb.jpg",
       "duration": 1553.65,
       "durationLabel": "25:54",
       "segments": 259,
@@ -791,7 +817,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E27_Help_Wanted/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E28_Portrait_of_Jocelyn",
@@ -803,8 +830,8 @@
       "branch": "main",
       "src": "S01E28_Portrait_of_Jocelyn/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E28_Portrait_of_Jocelyn/index.m3u8",
-      "thumbnail": "AH_Presents_S1E28_Portrait_of_Jocelyn/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E28_Portrait_of_Jocelyn/thumb.jpg",
+      "thumbnail": "S01E28_Portrait_of_Jocelyn/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E28_Portrait_of_Jocelyn/thumb.jpg",
       "duration": 1554.79,
       "durationLabel": "25:55",
       "segments": 260,
@@ -820,7 +847,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E28_Portrait_of_Jocelyn/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby",
@@ -832,8 +860,8 @@
       "branch": "main",
       "src": "S01E29_The_Orderly_World_of_Mr_Appleby/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E29_The_Orderly_World_of_Mr_Appleby/index.m3u8",
-      "thumbnail": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby/thumb.jpg",
+      "thumbnail": "S01E29_The_Orderly_World_of_Mr_Appleby/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E29_The_Orderly_World_of_Mr_Appleby/thumb.jpg",
       "duration": 1560.26,
       "durationLabel": "26:00",
       "segments": 260,
@@ -849,7 +877,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E29_The_Orderly_World_of_Mr_Appleby/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E30_Never_again",
@@ -861,8 +890,8 @@
       "branch": "main",
       "src": "S01E30_Never_Again/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E30_Never_Again/index.m3u8",
-      "thumbnail": "AH_Presents_S1E30_Never_again/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E30_Never_again/thumb.jpg",
+      "thumbnail": "S01E30_Never_Again/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E30_Never_Again/thumb.jpg",
       "duration": 1515.01,
       "durationLabel": "25:15",
       "segments": 253,
@@ -878,7 +907,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E30_Never_Again/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E31_The_gentleman_from_America",
@@ -890,8 +920,8 @@
       "branch": "main",
       "src": "S01E31_Gentleman_From_America/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E31_Gentleman_From_America/index.m3u8",
-      "thumbnail": "AH_Presents_S1E31_The_gentleman_from_America/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E31_The_gentleman_from_America/thumb.jpg",
+      "thumbnail": "S01E31_Gentleman_From_America/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E31_Gentleman_From_America/thumb.jpg",
       "duration": 1554.92,
       "durationLabel": "25:55",
       "segments": 260,
@@ -907,7 +937,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E31_Gentleman_From_America/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E32_The_baby_sitter",
@@ -919,8 +950,8 @@
       "branch": "main",
       "src": "S01E32_The_Babysitter/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E32_The_Babysitter/index.m3u8",
-      "thumbnail": "AH_Presents_S1E32_The_baby_sitter/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-1/main/AH_Presents_S1E32_The_baby_sitter/thumb.jpg",
+      "thumbnail": "S01E32_The_Babysitter/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E32_The_Babysitter/thumb.jpg",
       "duration": 1473.97,
       "durationLabel": "24:34",
       "segments": 246,
@@ -936,7 +967,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E32_The_Babysitter/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E33_The_belfry",
@@ -948,8 +980,8 @@
       "branch": "main",
       "src": "S01E33_The_Belfry/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E33_The_Belfry/index.m3u8",
-      "thumbnail": "AH_Presents_S1E33_The_belfry/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E33_The_belfry/thumb.jpg",
+      "thumbnail": "S01E33_The_Belfry/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E33_The_Belfry/thumb.jpg",
       "duration": 1554.79,
       "durationLabel": "25:55",
       "segments": 260,
@@ -965,7 +997,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-14/main/S01E33_The_Belfry/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E34_The_hidden_thing",
@@ -977,8 +1010,8 @@
       "branch": "main",
       "src": "S01E34_The_Hidden_Thing/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E34_The_Hidden_Thing/index.m3u8",
-      "thumbnail": "AH_Presents_S1E34_The_hidden_thing/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E34_The_hidden_thing/thumb.jpg",
+      "thumbnail": "S01E34_The_Hidden_Thing/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E34_The_Hidden_Thing/thumb.jpg",
       "duration": 1556.99,
       "durationLabel": "25:57",
       "segments": 260,
@@ -994,7 +1027,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E34_The_Hidden_Thing/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E35_The_legacy",
@@ -1006,8 +1040,8 @@
       "branch": "main",
       "src": "S01E35_The_Legacy/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E35_The_Legacy/index.m3u8",
-      "thumbnail": "AH_Presents_S1E35_The_legacy/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E35_The_legacy/thumb.jpg",
+      "thumbnail": "S01E35_The_Legacy/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E35_The_Legacy/thumb.jpg",
       "duration": 1559.26,
       "durationLabel": "25:59",
       "segments": 260,
@@ -1023,7 +1057,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E35_The_Legacy/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E36_Mink",
@@ -1035,8 +1070,8 @@
       "branch": "main",
       "src": "S01E36_The_Mink/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E36_The_Mink/index.m3u8",
-      "thumbnail": "AH_Presents_S1E36_Mink/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E36_Mink/thumb.jpg",
+      "thumbnail": "S01E36_The_Mink/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E36_The_Mink/thumb.jpg",
       "duration": 1552.72,
       "durationLabel": "25:53",
       "segments": 259,
@@ -1052,7 +1087,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E36_The_Mink/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E37_Decoy",
@@ -1064,8 +1100,8 @@
       "branch": "main",
       "src": "S01E37_Decoy/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E37_Decoy/index.m3u8",
-      "thumbnail": "AH_Presents_S1E37_Decoy/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E37_Decoy/thumb.jpg",
+      "thumbnail": "S01E37_Decoy/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E37_Decoy/thumb.jpg",
       "duration": 1511.48,
       "durationLabel": "25:11",
       "segments": 252,
@@ -1081,7 +1117,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E37_Decoy/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E38_The_creeper",
@@ -1093,8 +1130,8 @@
       "branch": "main",
       "src": "S01E38_The_Creeper/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E38_The_Creeper/index.m3u8",
-      "thumbnail": "AH_Presents_S1E38_The_creeper/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E38_The_creeper/thumb.jpg",
+      "thumbnail": "S01E38_The_Creeper/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E38_The_Creeper/thumb.jpg",
       "duration": 1531.7,
       "durationLabel": "25:32",
       "segments": 256,
@@ -1110,7 +1147,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E38_The_Creeper/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S1E39_Momentum",
@@ -1122,8 +1160,8 @@
       "branch": "main",
       "src": "S01E39_Momentum/index.m3u8",
       "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E39_Momentum/index.m3u8",
-      "thumbnail": "AH_Presents_S1E39_Momentum/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-2/main/AH_Presents_S1E39_Momentum/thumb.jpg",
+      "thumbnail": "S01E39_Momentum/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E39_Momentum/thumb.jpg",
       "duration": 1502.8,
       "durationLabel": "25:03",
       "segments": 251,
@@ -1139,7 +1177,8 @@
           "remoteUrl": "https://raw.githubusercontent.com/beckleykharisma9/hitch-data-15/main/S01E39_Momentum/subs/en.vtt",
           "default": true
         }
-      ]
+      ],
+      "thumbVersion": "1798680399"
     },
     {
       "id": "AH_Presents_S2E01_Wet Saturday",
